@@ -1,0 +1,97 @@
+{
+  "title": "Appeals - Student Disability Information",
+  "name": "studentDisabilityAppeal",
+  "path": "studentdisabilityappeal",
+  "type": "form",
+  "display": "form",
+  "tags": [
+    "common"
+  ],
+  "components": [
+    {
+      "input": true,
+      "tableView": false,
+      "key": "programYear",
+      "label": "Program Year",
+      "type": "hidden",
+      "lockKey": true
+    },
+    {
+      "label": "Disability Information",
+      "tag": "h3",
+      "className": "category-header-medium primary-color",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "Disability Information",
+      "refreshOnChange": false,
+      "key": "disabilityInformationTitle",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "title": "Disability Information panel",
+      "collapsible": false,
+      "hideLabel": true,
+      "key": "disabilityInformationPanel",
+      "type": "panel",
+      "label": "Panel",
+      "input": false,
+      "tableView": false,
+      "components": [
+        {
+          "input": true,
+          "tableView": true,
+          "label": "Are you a student with a permanent disability, or a persistent or prolonged disability, and applying for disability grants?",
+          "key": "studentNewPDPPDStatus",
+          "values": [
+            {
+              "value": "yes",
+              "label": "Yes",
+              "shortcut": ""
+            },
+            {
+              "value": "no",
+              "label": "No",
+              "shortcut": ""
+            }
+          ],
+          "validate": {
+            "required": true,
+            "onlyAvailableItems": true
+          },
+          "type": "radio",
+          "optionsLabelPosition": "right",
+          "lockKey": true,
+          "tooltip": "If you are a student with a permanent disability, or a persistent or prolonged disability, as defined below, you may be eligible for additional student financial assistance.\n\n    Permanent Disability:\n    Any impairment, including a physical, mental, intellectual, cognitive, learning, communication or sensory impairment - or a functional limitation - that restricts the ability of a person to perform the daily activities necessary to pursue studies at a post secondary school level or to participate in the labour force and that is expected to remain with the person for the person’s expected life.\n\n    Persistent or Prolonged Disability:\n    Any impairment, including a physical, mental, intellectual, cognitive, learning, communication or sensory impairment - or a\n    functional limitation - that restricts the ability of a person to perform the daily activities necessary to pursue studies at a post secondary school level or to participate in the labour force and has lasted, or is expected to last, for a period of at least 12 months but is not expected to remain with the person for the person’s expected life."
+        },
+        {
+          "key": "disabilityInformationPanelContent",
+          "label": "Content",
+          "input": false,
+          "tag": "p",
+          "attrs": [
+            {
+              "value": "",
+              "attr": ""
+            }
+          ],
+          "className": "alert alert-info fa fa-info-circle",
+          "content": "<strong> Info!</strong><br /> Please note you must have your disability status verified by StudentAid BC to receive disability funding. If your disability status has already been verified, no further action is required.\n<br/><br/>\nIf your disability status has not yet been verified by StudentAid BC, you must complete an <a class=\"formio-href\" href=\"https://studentaidbc.ca/sites/all/files/form-library/appendix_8-parttime.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">\nAppendix 8 for Part-Time Students - Disability Programs Application</a> to verify your permanent, or persistent or prolonged disability, and have your disability approved.\n<br/><br/>\nStudents with a permanent disability, or a persistent or prolonged disability may qualify for other programs. Contact the Accessibility Services Coordinator or financial aid office at your school, or visit <a class=\"formio-href\" href=\"https://studentaidbc.ca/\"target=\"_blank\" rel=\"noopener noreferrer\">\nwww.StudentAidBC.ca</a>",
+          "type": "htmlelement",
+          "conditional": {
+            "show": "true",
+            "when": "studentNewPDPPDStatus",
+            "eq": "yes"
+          },
+          "customClass": "banner-info",
+          "tableView": false
+        }
+      ]
+    }
+  ]
+}

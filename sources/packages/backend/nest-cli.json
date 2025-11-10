@@ -1,0 +1,131 @@
+{
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/api/src",
+  "compilerOptions": {
+    "plugins": [
+      {
+        "name": "@nestjs/swagger",
+        "options": {
+          "classValidatorShim": true,
+          "introspectComments": true,
+          "dtoKeyOfComment": "description",
+          "controllerKeyOfComment": "description"
+        }
+      }
+    ],
+    "webpack": true,
+    "tsConfigPath": "apps/api/tsconfig.app.json"
+  },
+  "projects": {
+    "sims-db": {
+      "type": "library",
+      "root": "libs/sims-db",
+      "entryFile": "index",
+      "sourceRoot": "libs/sims-db/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/sims-db/tsconfig.lib.json"
+      }
+    },
+    "api": {
+      "type": "application",
+      "root": "apps/api",
+      "entryFile": "main",
+      "sourceRoot": "apps/api/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/api/tsconfig.app.json"
+      }
+    },
+    "workers": {
+      "type": "application",
+      "root": "apps/workers",
+      "entryFile": "main",
+      "sourceRoot": "apps/workers/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/workers/tsconfig.app.json"
+      }
+    },
+    "db-migrations": {
+      "type": "application",
+      "root": "apps/db-migrations",
+      "entryFile": "main",
+      "sourceRoot": "apps/db-migrations/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/db-migrations/tsconfig.app.json"
+      }
+    },
+    "services": {
+      "type": "library",
+      "root": "libs/services",
+      "entryFile": "index",
+      "sourceRoot": "libs/services/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/services/tsconfig.lib.json"
+      }
+    },
+    "utilities": {
+      "type": "library",
+      "root": "libs/utilities",
+      "entryFile": "index",
+      "sourceRoot": "libs/utilities/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/utilities/tsconfig.lib.json"
+      }
+    },
+    "queue-consumers": {
+      "type": "application",
+      "root": "apps/queue-consumers",
+      "entryFile": "main",
+      "sourceRoot": "apps/queue-consumers/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/queue-consumers/tsconfig.app.json"
+      }
+    },
+    "test-db-seeding": {
+      "type": "application",
+      "root": "apps/test-db-seeding",
+      "entryFile": "main",
+      "sourceRoot": "apps/test-db-seeding/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/test-db-seeding/tsconfig.app.json"
+      }
+    },
+    "test-utils": {
+      "type": "library",
+      "root": "libs/test-utils",
+      "entryFile": "index",
+      "sourceRoot": "libs/test-utils/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/test-utils/tsconfig.lib.json"
+      }
+    },
+    "integrations": {
+      "type": "library",
+      "root": "libs/integrations",
+      "entryFile": "index",
+      "sourceRoot": "libs/integrations/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/integrations/tsconfig.lib.json"
+      }
+    },
+    "auth": {
+      "type": "library",
+      "root": "libs/auth",
+      "entryFile": "index",
+      "sourceRoot": "libs/auth/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/auth/tsconfig.lib.json"
+      }
+    },
+    "load-test-gateway": {
+      "type": "application",
+      "root": "apps/load-test-gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/load-test-gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/load-test-gateway/tsconfig.app.json"
+      }
+    }
+  },
+  "monorepo": true,
+  "root": "apps/api"
+}

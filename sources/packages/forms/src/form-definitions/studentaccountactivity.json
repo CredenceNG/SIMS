@@ -1,0 +1,1471 @@
+{
+  "title": "Student Account Activity",
+  "name": "studentAccountActivity",
+  "path": "studentaccountactivity",
+  "type": "form",
+  "display": "form",
+  "tags": [
+    "common"
+  ],
+  "components": [
+    {
+      "collapsible": false,
+      "key": "panel3",
+      "type": "panel",
+      "label": "Panel",
+      "input": false,
+      "tableView": false,
+      "components": [
+        {
+          "label": "HTML",
+          "tag": "h2",
+          "className": "category-header-large primary-color",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "All restrictions",
+          "refreshOnChange": false,
+          "key": "html6",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "HTML",
+          "tag": "p",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "Read about the restrictions and how you can resolve them.",
+          "refreshOnChange": false,
+          "key": "html7",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "HTML",
+          "tag": "h3",
+          "className": "category-header-medium primary-color mt-5",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "StudentAid BC Restrictions",
+          "refreshOnChange": false,
+          "key": "html9",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "title": "Code B3D - B.C. loan in default",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeB3DBcLoanInDefault",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Your B.C. loan is in default and has been transferred to the Revenue Services of British Columbia for further collection activity. You are restricted from further StudentAid BC funding. Please contact Revenue Services of British Columbia immediately before your credit rating is further impacted: 1-866-361-5050 (Toll free within North America) or 250-387-6093 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content46",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code B6A - Bankruptcy",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeB6A",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>According to the information on file, you have declared bankruptcy involving student loans. As your bankruptcy involves student loans, you are not eligible for funding through StudentAid BC and your application is currently restricted.</p>\n\n<p>If you have declared bankruptcy in which Canada student loan or British Columbia student loan funds were involved, you cease to be eligible for both federal and provincial assistance. You may be considered for further student financial assistance if federal and/or provincial authorities approve of the steps taken to meet rehabilitation criteria on your outstanding debt(s). For further information regarding rehabilitation with respect to Canada student loan funds, please contact the Canada Student Financial Assistance Program at 1-888-815-4514 to speak with a Case Review Officer. For further information regarding rehabilitation with respect to BC student loan funds, please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content47",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code ECRS - Early completion",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeEcrsEarlyCompletion",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>We have been advised that you completed your part-time program of study early. Therefore, the change in your study period end date has been recorded at StudentAid BC. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content48",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code PTSSR - Poor scholastic standing",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codePtssrPoorScholasticStanding",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Your account is restricted from future part-time funding due to poor scholastic standing. You are no longer eligible to receive student financial assistance. Students who have not successfully completed courses funded through student financial assistance may be reinstated to receive further part-time funding either by submitting a successful appeal or by successfully completing one semester funded through their own resources. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content49",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true,
+          "lockKey": true
+        },
+        {
+          "title": "Code SSR - Poor scholastic standing",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeSsrPoorScholasticStanding2",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A review of your scholastic standing while receiving student financial assistance indicates that you have withdrawn on two occasions or have failed to successfully complete 68 weeks of funded post-secondary study. By policy, this disqualifies you from further funding and a restriction has been placed on your file.</p>\n\n<p>Although you are not eligible for funding, you may apply to continue, or rehabilitate, your in-study payment-free status whenever you are enrolled in at least 60 per cent of a full-time course load of post-secondary study (40 per cent for students with a permanent disability, or a persistent or prolonged disability, who have been approved by StudentAid BC to study at the reduced course load) by submitting an in-study payment-free status application to the financial aid office at your school. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content58",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code SSRN - Poor scholastic standing",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeSsrnPoorScholasticStanding2",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your account due to repeated withdrawals or unsuccessful completion of studies. Because you appealed for further funding or had your eligibility for funding reinstated following two withdrawals or 68 weeks of unsuccessful study, and you subsequently withdrew or were unsuccessful completing studies, you are no longer eligible for StudentAid BC funding, nor in-study payment-free status. If you require additional information, please contact the financial assistance office of your post-secondary institution, or StudentAid BC at 1-800-561-1818 (within North America), 1-778-309-4621 (outside North America), or by email at StudentAidBC@gov.bc.ca.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content58",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code STRS - Transfer pending",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeStrsTransferPending",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Please note a transfer has been received and is pending ministry review. No funding can be disbursed until this process is completed. If you need more information, please contact StudentAid BC or your financial aid officer.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content50",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code UNCF - Maximum of unclassified funding",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeUncfMaximumUnclassifiedStudies",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Your future application is not eligible for funding as you are no longer eligible due to reaching your lifetime maximum of unclassified funding. If you need more information or have concerns, please contact StudentAid BC.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content51",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code UNCL - Maximum funding of unclassified funding",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeUncl",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Students enrolled in &#39;unclassified studies&#39; may be eligible for a maximum of 52 weeks of funding through StudentAid BC. You have exceeded the maximum allowable funded weeks for unclassified studies. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content52",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code APLE - Pending appeal",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "aplePendingAppeal",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A hold has been placed on your account. If you need more information or have concerns, please contact StudentAid BC.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content53",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code B2D - B.C. loan delinquency",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeB2DBcLoanDelinquency",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Our records indicate you are delinquent on your British Columbia student loan payments which disqualifies you for further funding through StudentAid BC. For information regarding your delinquency status, please contact your lender.<br />\nTo be considered for further funding through StudentAid BC, please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content54",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code B2 - B.C. loan delinquency",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "b6BBankruptcy",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Our records indicate you are delinquent on your British Columbia student loan payments which disqualifies you for further funding through StudentAid BC. For information regarding your delinquency status, please contact your lender.<br />\nTo be considered for further funding through StudentAid BC, please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content55",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code Z1 - Grant Overaward",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeZ1Overaward",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Due to an outstanding grant overaward from a previous student assistance application, you may not eligible for StudentAid BC funding at this time. This grant overaward must be repaid in full before further provincial funding can be considered. To arrange payment of your grant overaward, please contact Revenue Services of British Columbia at 1-866-361-5050 or (250) 387-6093. Once this overaward has been repaid in full, please contact StudentAidBC.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content55",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code SINR - Temporary Social Insurance Number (SIN) expiration",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "b6BBankruptcy1",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Our records indicate that your temporary Social Insurance Number (SIN) has either expired or is not valid for the entirety of your study period. For further information, please contact StudentAid BC at 1-800-561-1818 (within North America) or 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content56",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code BCLM - BC Lifetime Maximum Reached",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeZ2CanadaStudentFinancialAidRestriction2",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Our records indicate that you have reached your B.C. Lifetime loan maximum, which disqualifies you for further provincial funding through StudentAid BC. For further information, please contact StudentAid BC at 1-800-561-1818 (within North America) or 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content57",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "key": "codeLGCYRestrictionPanel",
+          "input": false,
+          "title": "Code LGCY - Legacy Restriction",
+          "tableView": false,
+          "components": [
+            {
+              "key": "codeLGCYRestrictionPanelContent",
+              "input": false,
+              "html": "<p>Our records indicate you have a restriction on your account from a past student loan that is preventing your application from moving forward. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "type": "content",
+              "lockKey": true,
+              "tableView": false,
+              "label": "Content"
+            }
+          ],
+          "type": "panel",
+          "collapsible": true,
+          "collapsed": true,
+          "lockKey": true,
+          "customClass": "collapsible",
+          "label": "Panel"
+        },
+        {
+          "title": "Code B6 - Bankruptcy",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeB6Bankruptcy",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>According to the information on file, you have declared bankruptcy involving student loans. As your bankruptcy involves student loans, you are not eligible for funding through StudentAid BC and your application is currently restricted.<br />\nYou should note the following:</p>\n\n<p>Rehabilitation Through StudentAid BC<br />\nIf you have declared bankruptcy in which Canada student loan or British Columbia student loan funds were involved, you cease to be eligible for both federal and provincial assistance. You may be considered for further student financial assistance if federal and/or provincial authorities approve of the steps taken to meet rehabilitation criteria on your outstanding debt(s).</p>\n\n<p>If you have any questions, please contact the Canada Student Financial Assistance Program at 1-888-815-4514 to speak with a Case Review Officer. For further information regarding rehabilitation with respect to BC student loan funds, please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content9",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code E2 - Bankruptcy",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeE2Bankruptcy",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>According to the information on file, you have declared bankruptcy involving student loans. As your bankruptcy involves student loans, you are not eligible for funding through StudentAid BC and your application is currently restricted.<br />\nYou should note the following:</p>\n\n<p>Rehabilitation Through StudentAid BC<br />\nIf you have declared bankruptcy in which Canada student loan or British Columbia student loan funds were involved, you cease to be eligible for both federal and provincial assistance. You may be considered for further student financial assistance if federal and/or provincial authorities approve of the steps taken to meet rehabilitation criteria on your outstanding debt(s).</p>\n\n<p>For further information regarding rehabilitation with respect to Canada student loan funds, please contact:<br />\nCanada Student Financial Assistance Program at 1-888-815-4514<br />\nFor further information regarding rehabilitation with respect to BC student loan funds, please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content13",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code AVCP - Aviation Commercial Pilot Program funded",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeAVCPTitle",
+          "type": "panel",
+          "label": "Panel",
+          "collapsed": true,
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Your application for assistance through StudentAid BC has been denied. You have been issued your maximum entitlement to funding through StudentAid BC for an aviation credential. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "contentAVCP",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ]
+        },
+        {
+          "title": "Code AVIR - Aviation Instructor's Rating funded",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeAVIRTitle",
+          "type": "panel",
+          "label": "Panel",
+          "collapsed": true,
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Your application for assistance through StudentAid BC has been denied. You have been issued your maximum entitlement to funding through StudentAid BC for an aviation credential. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "contentAVIR",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ]
+        },
+        {
+          "title": "Code AVEN - Aviation Endorsements funded",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeAVENTitle",
+          "type": "panel",
+          "label": "Panel",
+          "collapsed": true,
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Your application for assistance through StudentAid BC has been denied. You have been issued your maximum entitlement to funding through StudentAid BC for an aviation credential. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "contentAVEN",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ]
+        },
+        {
+          "label": "HTML",
+          "tag": "h3",
+          "className": "category-header-medium primary-color mt-5",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "National Student Loan Service Centre Restrictions",
+          "refreshOnChange": false,
+          "key": "html10",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "title": "Code 4 - Nearing the lifetime maximum",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "code4NearingTheLifetimeMaximum",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>You are approaching your Canada-B.C. integrated student loan maximum lifetime number of weeks allowable for funding for your current level of study.</p>\n\n<p>Canada-B.C. integrated student loan lifetime maximums are as follows:</p>\n\n<p>340 weeks of study for loans and/or payment-free status for first time borrowers on August 1, 1995 or later;<br />\n400 weeks of study for student enrolled in a doctoral program;<br />\n520 weeks of study for loans and/or payment-free status for students who received assistance prior to August 1, 1995; and<br />\n520 weeks of study including loans/payment-free status, for students with a permanent disability, or a persistent or prolonged disability, providing the disability status has been approved by the Canada Student Financial Assistance Program.<br />\nIf you reach the lifetime maximum during your study period, your funding will be continued to the end of the study period in which you are enrolled. If you have any questions, please contact the Canada Student Financial Assistance Program at 1-888-815-4514 to speak with a Case Review Officer.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content1",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code 5 - Reached the lifetime maximum",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "code5Something",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>You have exhausted the Canada-B.C. integrated student loan maximum lifetime number of weeks allowable for funding for your current level of study. We are unable to issue further assistance through StudentAid BC while this restriction is in effect.</p>\n\n<p>Canada-B.C. integrated student loan lifetime maximums are as follows:</p>\n\n<p>340 weeks of study for loans and/or payment-free status for first time borrowers on August 1, 1995 or later;<br />\n400 weeks of study for students enrolled in a doctoral program;<br />\n520 weeks of study for loans and/or payment-free status for students who received assistance prior to August 1, 1995; and<br />\n520 weeks of study including loans and/or payment-free status, for students with a permanent disability, or a persistent or prolonged disability, providing the disability status has been approved by the Canada Student Financial Assistance Program.<br />\nIf you reach the lifetime maximum during your study period, your funding will be continued to the end of the study period on your application. If you have any questions, please contact the Canada Student Financial Assistance Program at 1-888-815-4514 to speak with a Case Review Officer.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content2",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code 6 - Nearing the lifetime maximum",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "code6",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>You are approaching your Canada-B.C. integrated student loan maximum lifetime number of weeks allowable for funding for your current level of study.</p>\n\n<p>Canada-B.C. integrated student loan lifetime maximums are as follows:</p>\n\n<p>340 weeks of study for loans and/or payment-free status for first time borrowers on August 1, 1995 or later;<br />\n400 weeks of study for student enrolled in a doctoral program;<br />\n520 weeks of study for loans and/or payment-free status for students who received assistance prior to August 1, 1995; and<br />\n520 weeks of study including loans/payment-free status, for students with a permanent disability, or a persistent or prolonged disability, providing the disability status has been approved by the Canada Student Financial Assistance Program.<br />\nIf you reach the lifetime maximum during your study period, your funding will be continued to the end of the study period in which you are enrolled. If you have any questions, please contact the Canada Student Financial Assistance Program at 1-888-815-4514 to speak with a Case Review Officer.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content4",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code 7 - Reached the lifetime maximum",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "code7",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>You have exhausted the Canada-B.C. integrated student loan maximum lifetime number of weeks allowable for funding for your current level of study. We are unable to issue further assistance through StudentAid BC while this restriction is in effect.</p>\n\n<p>Canada-B.C. integrated student loan lifetime maximums are as follows:</p>\n\n<p>340 weeks of study for loans and/or payment-free status for first time borrowers on August 1, 1995 or later;<br />\n400 weeks of study for students enrolled in a doctoral program;<br />\n520 weeks of study for loans and/or payment-free status for students who received assistance prior to August 1, 1995; and<br />\n520 weeks of study including loans and/or payment-free status, for students with a permanent disability, or a persistent or prolonged disability, providing the disability status has been approved by the Canada Student Financial Assistance Program.<br />\nIf you reach the lifetime maximum during your study period, your funding will be continued to the end of the study period on your application. If you have any questions, please contact the Canada Student Financial Assistance Program at 1-888-815-4514 to speak with a Case Review Officer.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content5",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code 8 - Nearing the lifetime maximum",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "code8NearingTheLifetimeMaximum",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>You are approaching your Canada-B.C. integrated student loan maximum lifetime number of weeks allowable for funding for your current level of study.</p>\n\n<p>Canada-B.C. integrated student loan lifetime maximums are as follows:</p>\n\n<p>340 weeks of study for loans and/or payment-free status for first time borrowers on August 1, 1995 or later;<br />\n400 weeks of study for student enrolled in a doctoral program;<br />\n520 weeks of study for loans and/or payment-free status for students who received assistance prior to August 1, 1995; and<br />\n520 weeks of study including loans/payment-free status, for students with a permanent disability, or a persistent or prolonged disability, providing the disability status has been approved by the Canada Student Financial Assistance Program.<br />\nIf you reach the lifetime maximum during your study period, your funding will be continued to the end of the study period in which you are enrolled. If you have any questions, please contact the Canada Student Financial Assistance Program at 1-888-815-4514 to speak with a Case Review Officer.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content6",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code 9 - Reached the lifetime maximum",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "code9StudentReachedTheLifetimeMaximum",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>You have exhausted the Canada-B.C. integrated student loan maximum lifetime number of weeks allowable for funding for your current level of study. We are unable to issue further assistance through StudentAid BC while this restriction is in effect.</p>\n\n<p>Canada-B.C. integrated student loan lifetime maximums are as follows:</p>\n\n<p>340 weeks of study for loans and/or payment-free status for first time borrowers on August 1, 1995 or later;<br />\n400 weeks of study for students enrolled in a doctoral program;<br />\n520 weeks of study for loans and/or payment-free status for students who received assistance prior to August 1, 1995; and<br />\n520 weeks of study including loans and/or payment-free status, for students with a permanent disability, or a persistent or prolonged disability, providing the disability status has been approved by the Canada Student Financial Assistance Program.<br />\nIf you reach the lifetime maximum during your study period, your funding will be continued to the end of the study period on your application. If you have any questions, please contact the Canada Student Financial Assistance Program at 1-888-815-4514 to speak with a Case Review Officer.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content7",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code AV - Maximum for an aviation program",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeAv",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Your application for assistance through StudentAid BC has been denied. You have been issued your maximum entitlement to funding through StudentAid BC for aviation programs. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content8",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code BF - Risk guaranteed portfolios frozen",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeBfRiskGuaranteedPortfoliosFrozen",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content10",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code C - Restriction on file",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeCRestrictionOnFile",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content11",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code TD - Account closed",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeTdAccountClosed",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content12",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code FC - Failed credit check ",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeFcFailedCreditCheck",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Please note that there has been a failed credit check that has impacted your account. If you need more information or have concerns, please contact StudentAid BC.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content14",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code O - Grant overawards",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeOOveraward",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>Due to an outstanding grant overaward from a previous student assistance application, you are not eligible for StudentAid BC funding at this time. This grant overaward must be repaid in full before further provincial funding can be considered. To arrange payment of your grant overaward, please contact Revenue Services of British Columbia at 1-866-361-5050 or (250) 387-6093. Once this overaward has been repaid in full, please forward proof of payment to this office.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content15",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code P - Offense related to Canada student loans",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codePOffenseRelatedToCanadaStudentLoans",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content16",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code R - Risk-shared loan  collection",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeRRiskSharedLoanCollection",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content17",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code RB - Bankruptcy",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeRbBankruptcy",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>According to the information on file, you have declared bankruptcy involving student loans. As your bankruptcy involves student loans, you are not eligible for funding through StudentAid BC and your application is currently restricted.<br />\nYou should note the following:</p>\n\n<p>Rehabilitation Through StudentAid BC<br />\nIf you have declared bankruptcy in which Canada student loan or British Columbia student loan funds were involved, you cease to be eligible for both federal and provincial assistance. You may be considered for further student financial assistance if federal and/or provincial authorities approve of the steps taken to meet rehabilitation criteria on your outstanding debt(s).</p>\n\n<p>For further information regarding rehabilitation with respect to Canada student loan funds, please contact Canada Student Financial Assistance Program at 1-888-815-4514. For further information regarding rehabilitation with respect to BC student loan funds, please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content18",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code RJ - Ineligible for funding",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeRjIneligibleForFunding",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content19",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code RP - Offense related to Canada student loans",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeRpOffenseRelatedToCanadaStudentLoans",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content21",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code RP - Ineligible for funding",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeRp",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content20",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code T - Claim for loss",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeTClaimForLoss",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content22",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code W - Repayment assistance program",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeWRepaymentAssistanceProgram",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content24",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code X Risk-shared or direct loan in arrears",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeXRiskSharedOrDirectLoanInArrears",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content23",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code Z3 - Repayment assistance program",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeZ3RepaymentAssistanceProgram",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content25",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code ZR - Repayment assistance program",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeZrRepaymentAssistanceProgram",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content26",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code B7 - Reached lifetime maximum",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeB7ReachedLifetimeMaximum",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>As you have been advised per previous correspondence, you have exhausted the BC student loans (BCSL) maximum number weeks of funding. There is no appeal process for obtaining further BC funding through StudentAid BC, after reaching the maximum number of weeks. You may still be eligible for funding or in-study payment-free status under the Canada Student Financial Assistance Program. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content27",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code BO - Nearing lifetime maximum",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeBoNearingLifetimeMaximum",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>You are approaching your BC student loans (BCSL) maximum number of weeks of funding. For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content28",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code RD - Ineligible for funding",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeRdIneligibleForFunding",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content29",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code XB - Altered date",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeXbAlteredDate",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content30",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code XD - Altered date for direct lend",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeXdAlteredDateForDirectLend",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content31",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code XJ - Canada Student Financial Assistance Program restriction",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeXjCanadaStudentFinancialAidRestriction",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content32",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code XP - Canada Student Financial Assistance Program restriction",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeXpOffense",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content33",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code SA - Canada Student Financial Assistance Program restriction",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeSaCanadaStudentFinancialAidRestriction",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content34",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code SO - Canada Student Financial Assistance Program restriction",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeSoCanadaStudentFinancialAidRestriction",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content35",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code IC - Canada Student Financial Assistance Program restriction",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeIcCanadaStudentFinancialAidRestriction",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content36",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code IS - Canada Student Financial Assistance Program restriction",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeIsCanadaStudentFinancialAidRestriction",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content37",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code F3 - Fraud",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeF3Fraud",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content38",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code F4 - Fraud",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeF4Fraud",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content39",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code F5 - Fraud",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeF4Fraud1",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content40",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code DR - Canada Student Financial Assistance Program restriction",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeDr",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content41",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code B5 - Lifetime maximum for permanent disability",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeB5LifetimeMaximumForPermanentDisability",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>As you have been advised per previous correspondence, you have exhausted the BC student loans (BCSL) maximum number weeks of funding for student with a permanent disability. . For further information please contact StudentAid BC at 1-800-561-1818 (within North America) 1-778-309-4621 (outside North America).</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content42",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true,
+          "lockKey": true
+        },
+        {
+          "title": "Code A - Canada Student Financial Assistance Program restriction",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeACanadaStudentFinancialAidRestriction",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content43",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "title": "Code Z2 - Canada student financial aid restriction",
+          "customClass": "collapsible",
+          "collapsible": true,
+          "key": "codeZ2CanadaStudentFinancialAidRestriction",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "html": "<p>A restriction has been placed on your file by officials of the Canada Student Financial Assistance Program which disqualifies you from receiving further funding through StudentAid BC. For information regarding this restriction and possible resolution you will need to contact the Canada Student Financial Assistance Program at 1-888-815-4514 and ask to be transferred to the Case Review Unit.</p>\n",
+              "label": "Content",
+              "refreshOnChange": false,
+              "key": "content45",
+              "type": "content",
+              "input": false,
+              "tableView": false
+            }
+          ],
+          "collapsed": true
+        }
+      ],
+      "hideLabel": true
+    },
+    {
+      "label": "applicationId",
+      "key": "applicationId",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "label": "applicationStatus",
+      "key": "applicationStatus",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    }
+  ]
+}

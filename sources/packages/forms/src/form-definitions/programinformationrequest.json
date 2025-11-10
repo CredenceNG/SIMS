@@ -1,0 +1,566 @@
+{
+  "title": "Program Information Request",
+  "name": "programInformationRequest",
+  "path": "programinformationrequest",
+  "type": "form",
+  "display": "form",
+  "tags": [
+    "common"
+  ],
+  "components": [
+    {
+      "label": "Student Name",
+      "tag": "p",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "<span class=\"category-header-large primary-color mr-2\">{{ data.studentFullName }}</span> <span class=\"fa fa-circle formio-status-chip {{ data.programInfoRequestStatus }} mt-1\">{{ data.pirStatus }}</span>",
+      "refreshOnChange": true,
+      "customClass": "mt-5",
+      "key": "html16",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "label": "Application Number | Location Name | Study Dates",
+      "tag": "p",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "  <span class=\"label-bold\">Application #: </span\r\n  ><span class=\"label-value\">{{ data.applicationNumber }}</span\r\n  ><span class=\"muted-content label-value\"> | </span\r\n  ><span class=\"label-bold\">Location: </span\r\n  ><span class=\"label-value\">{{ data.institutionLocationName }}</span>",
+      "refreshOnChange": true,
+      "key": "html17",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "label": "HTML",
+      "tag": "hr",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "refreshOnChange": false,
+      "customClass": "font-weight-bold",
+      "key": "html5",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "title": "Provided by the student Panel",
+      "customClass": "formio-panel-bg-secondary",
+      "collapsible": false,
+      "hideLabel": true,
+      "key": "studentSettings",
+      "type": "panel",
+      "label": "Panel",
+      "input": false,
+      "tableView": false,
+      "components": [
+        {
+          "label": "HTML",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "Provided by the student",
+          "refreshOnChange": false,
+          "customClass": "category-header-medium primary-color",
+          "key": "html15",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false,
+          "tag": "p",
+          "isNew": false
+        },
+        {
+          "label": "HTML",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "Program name",
+          "refreshOnChange": false,
+          "customClass": "label-bold",
+          "key": "html",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "Location Name",
+          "tag": "p",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "<!--studentCustomProgram value is from the application dynamic data(text field) \nand studentSelectedProgram is from the program drop down -->\n{{ data.studentCustomProgram ?? data.studentSelectedProgram }}",
+          "refreshOnChange": true,
+          "customClass": "label-value",
+          "key": "programName",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false,
+          "hideOnChildrenHidden": false
+        },
+        {
+          "label": "HTML",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "Program description",
+          "refreshOnChange": false,
+          "customClass": "label-bold",
+          "key": "html1",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "Location Name",
+          "tag": "p",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "<!--studentCustomProgramDescription value is from the application dynamic data(text field) \nand studentSelectedProgram is from the program drop down-->\n{{ data.studentCustomProgramDescription ?? data.studentSelectedProgramDescription }}",
+          "refreshOnChange": true,
+          "customClass": "label-value",
+          "key": "programDescription",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false,
+          "hideOnChildrenHidden": false
+        },
+        {
+          "label": "HTML",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "Study dates",
+          "refreshOnChange": false,
+          "customClass": "label-bold",
+          "key": "html2",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "Study Period",
+          "tag": "p",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "{{ data.studentStudyStartDate + \" - \" + data.studentStudyEndDate }}",
+          "refreshOnChange": true,
+          "customClass": "label-value",
+          "key": "studyPeriod",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false,
+          "hideOnChildrenHidden": false
+        },
+        {
+          "label": "HTML",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "Offering intensity",
+          "refreshOnChange": false,
+          "customClass": "label-bold",
+          "key": "html3",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "HTML",
+          "tag": "p",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "{{ data.offeringIntensitySelectedByStudent }}",
+          "refreshOnChange": true,
+          "customClass": "label-value",
+          "key": "offeringIntensitySelectedByStudentHTML",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false,
+          "hideOnChildrenHidden": false
+        },
+        {
+          "label": "HTML",
+          "tag": "hr",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "refreshOnChange": false,
+          "customClass": "font-weight-bold",
+          "key": "html6",
+          "conditional": {
+            "show": "true",
+            "when": "isSelectedOfferingPartTime",
+            "eq": "true"
+          },
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "Data Grid",
+          "disableAddingRemovingRows": true,
+          "reorder": false,
+          "addAnotherPosition": "bottom",
+          "layoutFixed": false,
+          "enableRowGroups": false,
+          "initEmpty": false,
+          "customClass": "formio-datagrid-unset",
+          "hideLabel": true,
+          "tableView": false,
+          "key": "courseDetails",
+          "conditional": {
+            "show": "true",
+            "when": "isSelectedOfferingPartTime",
+            "eq": "true"
+          },
+          "type": "datagrid",
+          "input": true,
+          "components": [
+            {
+              "label": "HTML",
+              "attrs": [
+                {
+                  "attr": "",
+                  "value": ""
+                }
+              ],
+              "content": "<strong>Course name</strong><br/>{{ row.courseName }} {{ row.courseCode }}",
+              "refreshOnChange": false,
+              "key": "html",
+              "type": "htmlelement",
+              "input": false,
+              "tableView": false,
+              "tag": "p",
+              "inDataGrid": true
+            },
+            {
+              "label": "HTML",
+              "attrs": [
+                {
+                  "attr": "",
+                  "value": ""
+                }
+              ],
+              "content": "<strong>Course dates</strong><br/>{{ row.courseStartDate }} - {{ row.courseEndDate }}",
+              "refreshOnChange": false,
+              "key": "html1",
+              "type": "htmlelement",
+              "input": false,
+              "tableView": false,
+              "tag": "p",
+              "inDataGrid": true
+            }
+          ]
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "title": "Institution entered details",
+      "collapsible": false,
+      "hideLabel": true,
+      "key": "institutionEnteredDetails",
+      "logic": [
+        {
+          "name": "Check PIR Status Logic",
+          "trigger": {
+            "type": "javascript",
+            "javascript": "result = (data.pirStatus !== 'Required')"
+          },
+          "actions": [
+            {
+              "name": "Disable inputs",
+              "type": "property",
+              "property": {
+                "label": "Disabled",
+                "value": "disabled",
+                "type": "boolean"
+              },
+              "state": true
+            }
+          ]
+        }
+      ],
+      "type": "panel",
+      "label": "Institution Entered Details",
+      "input": false,
+      "tableView": false,
+      "components": [
+        {
+          "label": "Deny program information request",
+          "tableView": false,
+          "defaultValue": false,
+          "key": "denyProgramInformationRequest",
+          "type": "checkbox",
+          "input": true
+        },
+        {
+          "label": "Deny reason",
+          "widget": "choicesjs",
+          "tableView": true,
+          "validate": {
+            "required": true,
+            "onlyAvailableItems": true
+          },
+          "key": "pirDenyReasonId",
+          "customConditional": "show=data.denyProgramInformationRequest;",
+          "type": "select",
+          "input": true,
+          "searchThreshold": 0.3
+        },
+        {
+          "label": "Other reason",
+          "autoExpand": false,
+          "showCharCount": true,
+          "tableView": false,
+          "validate": {
+            "required": true,
+            "maxLength": 500
+          },
+          "key": "otherReasonDesc",
+          "customConditional": "//The value of other is 1, so we are showing the Other Reason, when the Institution user selects Other\nshow=(data.pirDenyReasonId===1);",
+          "type": "textarea",
+          "input": true
+        },
+        {
+          "label": "offeringIntensitySelectedByStudent",
+          "customDefaultValue": "value = data.offeringIntensitySelectedByStudent",
+          "key": "offeringIntensitySelectedByStudent",
+          "type": "hidden",
+          "input": true,
+          "tableView": false
+        },
+        {
+          "label": "Program",
+          "widget": "choicesjs",
+          "placeholder": "<i class='fa fa-search'></i> search for the program",
+          "tableView": true,
+          "refreshOn": "data",
+          "validate": {
+            "required": true
+          },
+          "key": "selectedProgram",
+          "customConditional": "show = !data.denyProgramInformationRequest;",
+          "type": "select",
+          "input": true,
+          "hideOnChildrenHidden": false,
+          "searchThreshold": 0.3
+        },
+        {
+          "label": "Offering",
+          "widget": "choicesjs",
+          "placeholder": "<i class='fa fa-search'></i> search for the offering",
+          "tableView": true,
+          "refreshOn": "data",
+          "validate": {
+            "required": true
+          },
+          "key": "selectedOffering",
+          "customConditional": "show =!data.denyProgramInformationRequest && (\r\n  // While the PIR is being completed by the user.\r\n  (data.pirStatus === \"Required\" && !data.showCustomOffering)\r\n  // Or when it was completed in some way with a public offering.\r\n  || (data.pirStatus !== \"Required\" && data.offeringType === \"Public\"));\r\n  \r\n",
+          "type": "select",
+          "input": true,
+          "searchThreshold": 0.3
+        },
+        {
+          "label": "Study period warning",
+          "tag": "p",
+          "className": "alert alert-warning fa fa-exclamation-triangle w-100",
+          "attrs": [
+            {
+              "value": "",
+              "attr": ""
+            }
+          ],
+          "content": "<span class=\"font-bold ml-2\">This study end date has past</span>\n<br>\n<span>The selected study period has past.  Students can no longer receive funding. Continuing with the application will require StudentAid BC approval to be eligible for funding.</span>",
+          "refreshOnChange": false,
+          "customClass": "banner-warning",
+          "key": "institutionEnteredDetailsStudyPeriodWarning",
+          "conditional": {
+            "show": true,
+            "when": "studyEndDateBeforeSixWeeksFromApplicationSubmission",
+            "eq": "true"
+          },
+          "type": "htmlelement",
+          "input": false,
+          "hideLabel": true,
+          "lockKey": true,
+          "tableView": false
+        }
+      ]
+    },
+    {
+      "html": "<p style=\"text-align:center;\">or</p>\n",
+      "label": "Content",
+      "customClass": "well-sub-header-small",
+      "refreshOnChange": false,
+      "key": "content",
+      "customConditional": "show = !data.denyProgramInformationRequest && data.pirStatus === \"Required\"",
+      "type": "content",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "title": "Create program",
+      "collapsible": false,
+      "hideLabel": true,
+      "key": "institutionEnteredDetails",
+      "customConditional": "show = !data.denyProgramInformationRequest && data.pirStatus === \"Required\"",
+      "type": "panel",
+      "label": "Institution Entered Details",
+      "input": false,
+      "tableView": false,
+      "components": [
+        {
+          "label": "HTML",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "If program or study period does not exist",
+          "refreshOnChange": false,
+          "customClass": "category-header-medium primary-color",
+          "key": "html4",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false,
+          "tag": "p"
+        },
+        {
+          "label": "HTML",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "If the program the student would like to attend does not exist in StudentAid BC, you will need to create an approved program and offering entry. ",
+          "refreshOnChange": false,
+          "key": "html14",
+          "customConditional": "show = !data.denyProgramInformationRequest;",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false,
+          "tag": "p"
+        },
+        {
+          "label": "Create program",
+          "action": "custom",
+          "showValidations": false,
+          "leftIcon": "fa fa-plus-circle",
+          "tableView": false,
+          "key": "createProgram",
+          "customConditional": "show = data.isReadOnlyUser !== true;",
+          "type": "button",
+          "custom": "form.emit('customEvent', {\n  type: \"routeToCreateProgram\"\n});",
+          "input": true,
+          "hideOnChildrenHidden": false
+        }
+      ]
+    },
+    {
+      "label": "Application submitted date",
+      "persistent": "client-only",
+      "key": "applicationSubmittedDate",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "input": true,
+      "tableView": true,
+      "key": "isSelectedOfferingPartTime",
+      "label": "isSelectedOfferingPartTime",
+      "type": "hidden",
+      "calculateValue": "value = data.offeringIntensitySelectedByStudent === 'Part Time'"
+    },
+    {
+      "label": "pirStatus",
+      "key": "pirStatus",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "label": "applicationId",
+      "key": "applicationId",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "label": "applicationStatus",
+      "key": "applicationStatus",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "input": true,
+      "tableView": false,
+      "key": "selectedOfferingEndDate",
+      "label": "Selected offering end date",
+      "type": "hidden",
+      "lockKey": true,
+      "isNew": false
+    },
+    {
+      "label": "Study end date before six weeks from application submission",
+      "persistent": "client-only",
+      "calculateValue": "/**\r\n * Checks if the study end date of the offering selected to complete PIR\r\n * is less than six weeks from application submission date.\r\n * \r\n */\r\n\r\nvalue =\r\n  !!data.selectedOfferingEndDate &&\r\n  !!data.applicationSubmittedDate &&\r\n  utils.custom.isLessThanGivenWeeks(data.selectedOfferingEndDate, 6, {referenceDate: data.applicationSubmittedDate});\r\n",
+      "key": "studyEndDateBeforeSixWeeksFromApplicationSubmission",
+      "type": "hidden",
+      "input": true,
+      "tableView": false,
+      "lockKey": true
+    }
+  ]
+}

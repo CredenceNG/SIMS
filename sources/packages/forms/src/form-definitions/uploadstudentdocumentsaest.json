@@ -1,0 +1,138 @@
+{
+  "title": "AEST Upload Student Documents",
+  "name": "uploadStudentDocumentsAEST",
+  "path": "uploadstudentdocumentsaest",
+  "type": "form",
+  "display": "form",
+  "tags": [
+    "common"
+  ],
+  "components": [
+    {
+      "title": "File Upload",
+      "collapsible": false,
+      "hideLabel": true,
+      "key": "fileUploadPanel",
+      "type": "panel",
+      "label": "Panel",
+      "input": false,
+      "tableView": false,
+      "components": [
+        {
+          "label": "HTML",
+          "tag": "h3",
+          "className": "category-header-medium primary-color",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "Upload a document for the student",
+          "refreshOnChange": false,
+          "key": "html3",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "HTML",
+          "tag": "h4",
+          "className": "category-header-small",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "Instructions",
+          "refreshOnChange": false,
+          "key": "html7",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "HTML",
+          "tag": "p",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "Ensure the file name matches the contents in the document, as the file name will display to students (e.g. BCeID_Identification.pdf).\n",
+          "refreshOnChange": false,
+          "customClass": "align-bullets",
+          "key": "html4",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "File Upload",
+          "description": "<span class=\"text-dark\">We accept <span class=\"font-weight-bold\">JPG, PNG, DOC, DOCX, PDF, TXT</span></span> \n<span class=\"float-right text-dark\">15MB file limit each</span>",
+          "hideLabel": true,
+          "tableView": false,
+          "storage": "url",
+          "dir": "Ministry Upload to Student - Temporary File",
+          "webcam": false,
+          "fileTypes": [
+            {
+              "label": "",
+              "value": ""
+            }
+          ],
+          "filePattern": ".pdf,.doc,.docx,.jpg,.png,.txt",
+          "fileMaxSize": "15MB",
+          "multiple": true,
+          "redrawOn": "data",
+          "validate": {
+            "required": true,
+            "customMessage": "You must upload at least one file, and the total number of uploaded files cannot exceed {{data.maxUploadedFiles}}.",
+            "custom": "const files = data[instance.key] || []; valid = files.length > data.maxUploadedFiles ? false : true;"
+          },
+          "key": "fileUpload",
+          "type": "file",
+          "url": "student/{{data.studentId}}/files",
+          "input": true
+        }
+      ]
+    },
+    {
+      "label": "Student ID",
+      "defaultValue": "455",
+      "key": "studentId",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "label": "applicationId",
+      "persistent": "client-only",
+      "key": "applicationId",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "label": "applicationStatus",
+      "persistent": "client-only",
+      "key": "applicationStatus",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "input": true,
+      "tableView": true,
+      "key": "maxUploadedFiles",
+      "label": "maxUploadedFiles",
+      "persistent": false,
+      "type": "hidden",
+      "lockKey": true,
+      "calculateValue": "value = 25;",
+      "calculateServer": true
+    }
+  ]
+}

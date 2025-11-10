@@ -1,0 +1,872 @@
+{
+  "title": "Institution Profile",
+  "name": "institutionprofile",
+  "path": "institutionprofile",
+  "type": "form",
+  "display": "form",
+  "tags": [
+    "common"
+  ],
+  "components": [
+    {
+      "label": "HTML",
+      "tag": "h2",
+      "className": "category-header-large primary-color",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "Institution profile",
+      "refreshOnChange": false,
+      "key": "html",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "label": "HTML",
+      "tag": "p",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "The details below should reflect your main institution office.",
+      "refreshOnChange": false,
+      "key": "html4",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "title": "Institution details panel",
+      "collapsible": false,
+      "hideLabel": true,
+      "key": "institutionDetailsPanel",
+      "logic": [
+        {
+          "name": "Client type not AEST",
+          "trigger": {
+            "type": "javascript",
+            "javascript": "result = (data.clientType !== 'aest')"
+          },
+          "actions": [
+            {
+              "name": "Disable Inputs",
+              "type": "property",
+              "property": {
+                "label": "Disabled",
+                "value": "disabled",
+                "type": "boolean"
+              },
+              "state": true
+            }
+          ]
+        }
+      ],
+      "type": "panel",
+      "label": "Panel",
+      "input": false,
+      "tableView": false,
+      "components": [
+        {
+          "label": "Legal operating name",
+          "tooltip": "This name is from your BCeID account and is not possible to change it here. Please visit bceid.ca.",
+          "disabled": true,
+          "tableView": true,
+          "clearOnHide": false,
+          "validate": {
+            "required": true,
+            "maxLength": 250
+          },
+          "key": "legalOperatingName",
+          "logic": [
+            {
+              "name": "Enable legalOperatingName for creation",
+              "trigger": {
+                "type": "simple",
+                "simple": {
+                  "show": true,
+                  "when": "mode",
+                  "eq": "create"
+                }
+              },
+              "actions": [
+                {
+                  "name": "Set disabled as false",
+                  "type": "property",
+                  "property": {
+                    "label": "Disabled",
+                    "value": "disabled",
+                    "type": "boolean"
+                  },
+                  "state": false
+                }
+              ]
+            }
+          ],
+          "attributes": {
+            "data-cy": "legalOperatingName"
+          },
+          "type": "textfield",
+          "input": true
+        },
+        {
+          "label": "Operating name",
+          "tooltip": "Your operating name is what you go by mainly and is publicly known.",
+          "tableView": true,
+          "clearOnHide": false,
+          "validate": {
+            "required": true,
+            "maxLength": 250
+          },
+          "key": "operatingName",
+          "attributes": {
+            "data-cy": "operatingName"
+          },
+          "type": "textfield",
+          "input": true
+        },
+        {
+          "label": "Institution type",
+          "widget": "html5",
+          "tableView": true,
+          "clearOnHide": false,
+          "validate": {
+            "required": true
+          },
+          "key": "institutionType",
+          "attributes": {
+            "data-cy": "institutionType"
+          },
+          "type": "select",
+          "input": true,
+          "searchThreshold": 0.3
+        },
+        {
+          "label": "Institution regulatory body",
+          "widget": "choicesjs",
+          "tableView": true,
+          "data": {
+            "values": [
+              {
+                "label": "Private Act of BC Legislature",
+                "value": "private-act"
+              },
+              {
+                "label": "ICBC",
+                "value": "icbc"
+              },
+              {
+                "label": "DQAB",
+                "value": "dqab"
+              },
+              {
+                "label": "PTIB",
+                "value": "ptib"
+              },
+              {
+                "label": "Skilled Trades BC",
+                "value": "skilledTradesBC"
+              },
+              {
+                "value": "senateOrEducationCouncil",
+                "label": "Senate, Academic Council, Education Council, and/or Program Council and Board of Governors"
+              },
+              {
+                "value": "other",
+                "label": "Other"
+              }
+            ]
+          },
+          "clearOnHide": false,
+          "validate": {
+            "required": true,
+            "onlyAvailableItems": true
+          },
+          "key": "regulatingBody",
+          "attributes": {
+            "data-cy": "regulatingBody"
+          },
+          "type": "select",
+          "input": true,
+          "searchThreshold": 0.3
+        },
+        {
+          "input": true,
+          "tableView": true,
+          "label": "Other regulatory body",
+          "key": "otherRegulatingBody",
+          "validate": {
+            "required": true,
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "conditional": {
+            "show": "true",
+            "when": "regulatingBody",
+            "eq": "other"
+          },
+          "type": "textfield",
+          "lockKey": true
+        },
+        {
+          "label": "Established date",
+          "placeholder": "Select date",
+          "widget": {
+            "type": "calendar",
+            "allowInput": true,
+            "clickOpens": true,
+            "enableDate": true,
+            "enableTime": false,
+            "mode": "single",
+            "noCalendar": false,
+            "format": "yyyy-MM-dd",
+            "dateFormat": "yyyy-MM-dd",
+            "useLocaleSettings": false,
+            "hourIncrement": 1,
+            "minuteIncrement": 5,
+            "time_24hr": false,
+            "saveAs": "text",
+            "locale": "en",
+            "displayInTimezone": "viewer"
+          },
+          "tableView": true,
+          "validate": {
+            "required": true
+          },
+          "key": "establishedDate",
+          "attributes": {
+            "data-cy": "establishedDate"
+          },
+          "type": "textfield",
+          "input": true
+        },
+        {
+          "label": "Columns",
+          "columns": [
+            {
+              "components": [
+                {
+                  "label": "Primary email",
+                  "tableView": true,
+                  "clearOnHide": false,
+                  "validate": {
+                    "required": true
+                  },
+                  "key": "primaryEmail",
+                  "attributes": {
+                    "data-cy": "primaryEmail"
+                  },
+                  "type": "email",
+                  "input": true
+                }
+              ],
+              "width": 6,
+              "offset": 0,
+              "push": 0,
+              "pull": 0,
+              "size": "md",
+              "currentWidth": 6
+            },
+            {
+              "components": [
+                {
+                  "label": "Primary phone number",
+                  "tableView": true,
+                  "clearOnHide": false,
+                  "validate": {
+                    "required": true,
+                    "minLength": 10,
+                    "maxLength": 20
+                  },
+                  "key": "primaryPhone",
+                  "attributes": {
+                    "data-cy": "primaryPhone"
+                  },
+                  "type": "textfield",
+                  "input": true,
+                  "hideOnChildrenHidden": false
+                }
+              ],
+              "width": 6,
+              "offset": 0,
+              "push": 0,
+              "pull": 0,
+              "size": "md",
+              "currentWidth": 6
+            }
+          ],
+          "hideOnChildrenHidden": false,
+          "key": "columns4",
+          "type": "columns",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "Institution website",
+          "tableView": true,
+          "clearOnHide": false,
+          "validate": {
+            "required": true,
+            "maxLength": 100
+          },
+          "key": "website",
+          "attributes": {
+            "data-cy": "website"
+          },
+          "type": "url",
+          "input": true
+        }
+      ]
+    },
+    {
+      "label": "HTML",
+      "tag": "h2",
+      "className": "category-header-large primary-color mt-6",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "Primary contact",
+      "refreshOnChange": false,
+      "key": "html1",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "label": "HTML",
+      "tag": "p",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "Name someone who can be the main contact for your institution. This may be yourself or someone similar.",
+      "refreshOnChange": false,
+      "key": "html3",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "title": "Primary contact panel",
+      "collapsible": false,
+      "hideLabel": true,
+      "key": "primaryContactPanel",
+      "logic": [
+        {
+          "name": "Disable inputs for Client not AEST",
+          "trigger": {
+            "type": "javascript",
+            "javascript": "result = (data.clientType !== 'aest')"
+          },
+          "actions": [
+            {
+              "name": "Disable Inputs",
+              "type": "property",
+              "property": {
+                "label": "Disabled",
+                "value": "disabled",
+                "type": "boolean"
+              },
+              "state": true
+            }
+          ]
+        }
+      ],
+      "type": "panel",
+      "label": "Panel",
+      "input": false,
+      "tableView": false,
+      "components": [
+        {
+          "label": "Columns",
+          "columns": [
+            {
+              "components": [
+                {
+                  "label": "First name",
+                  "tableView": true,
+                  "validate": {
+                    "required": true,
+                    "maxLength": 100
+                  },
+                  "key": "primaryContactFirstName",
+                  "attributes": {
+                    "data-cy": "primaryContactFirstName"
+                  },
+                  "type": "textfield",
+                  "input": true,
+                  "hideOnChildrenHidden": false
+                }
+              ],
+              "width": 6,
+              "offset": 0,
+              "push": 0,
+              "pull": 0,
+              "size": "md",
+              "currentWidth": 6
+            },
+            {
+              "components": [
+                {
+                  "label": "Last name",
+                  "tableView": true,
+                  "validate": {
+                    "required": true,
+                    "maxLength": 100
+                  },
+                  "key": "primaryContactLastName",
+                  "attributes": {
+                    "data-cy": "primaryContactLastName"
+                  },
+                  "type": "textfield",
+                  "input": true,
+                  "hideOnChildrenHidden": false
+                }
+              ],
+              "width": 6,
+              "offset": 0,
+              "push": 0,
+              "pull": 0,
+              "size": "md",
+              "currentWidth": 6
+            }
+          ],
+          "hideOnChildrenHidden": false,
+          "key": "columns2",
+          "type": "columns",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "Columns",
+          "columns": [
+            {
+              "components": [
+                {
+                  "label": "Email",
+                  "tableView": true,
+                  "validate": {
+                    "required": true
+                  },
+                  "key": "primaryContactEmail",
+                  "attributes": {
+                    "data-cy": "primaryContactEmail"
+                  },
+                  "type": "email",
+                  "input": true
+                }
+              ],
+              "width": 6,
+              "offset": 0,
+              "push": 0,
+              "pull": 0,
+              "size": "md",
+              "currentWidth": 6
+            },
+            {
+              "components": [
+                {
+                  "label": "Phone number",
+                  "tableView": true,
+                  "calculateValue": "value = value.replace(/\\D/g, '');",
+                  "validate": {
+                    "required": true,
+                    "minLength": 10,
+                    "maxLength": 20
+                  },
+                  "key": "primaryContactPhone",
+                  "attributes": {
+                    "data-cy": "primaryContactPhone"
+                  },
+                  "type": "textfield",
+                  "input": true,
+                  "hideOnChildrenHidden": false
+                }
+              ],
+              "width": 6,
+              "offset": 0,
+              "push": 0,
+              "pull": 0,
+              "size": "md",
+              "currentWidth": 6
+            }
+          ],
+          "hideOnChildrenHidden": false,
+          "key": "columns3",
+          "type": "columns",
+          "input": false,
+          "tableView": false
+        }
+      ]
+    },
+    {
+      "label": "HTML",
+      "tag": "h2",
+      "className": "category-header-large primary-color mt-6",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "Mailing address",
+      "refreshOnChange": false,
+      "key": "html2",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "label": "Mailing Address",
+      "tableView": false,
+      "key": "mailingAddress",
+      "type": "container",
+      "input": true,
+      "components": [
+        {
+          "title": "Mailing address panel",
+          "collapsible": false,
+          "hideLabel": true,
+          "key": "mailingAddressPanel",
+          "type": "panel",
+          "label": "Panel",
+          "input": false,
+          "tableView": false,
+          "components": [
+            {
+              "label": "Address line 1",
+              "tableView": true,
+              "validate": {
+                "required": true,
+                "maxLength": 100
+              },
+              "key": "addressLine1",
+              "attributes": {
+                "data-cy": "addressLine1"
+              },
+              "type": "textfield",
+              "input": true
+            },
+            {
+              "label": "Address line 2",
+              "tableView": true,
+              "validate": {
+                "maxLength": 100
+              },
+              "key": "addressLine2",
+              "attributes": {
+                "data-cy": "addressLine2"
+              },
+              "type": "textfield",
+              "input": true
+            },
+            {
+              "label": "Columns",
+              "columns": [
+                {
+                  "components": [
+                    {
+                      "label": "Country",
+                      "widget": "choicesjs",
+                      "tableView": true,
+                      "data": {
+                        "values": [
+                          {
+                            "label": "Canada",
+                            "value": "Canada"
+                          },
+                          {
+                            "label": "Other",
+                            "value": "other"
+                          }
+                        ]
+                      },
+                      "validate": {
+                        "required": true,
+                        "onlyAvailableItems": true
+                      },
+                      "key": "selectedCountry",
+                      "attributes": {
+                        "data-cy": "selectedCountry"
+                      },
+                      "type": "select",
+                      "input": true
+                    }
+                  ],
+                  "width": 6,
+                  "offset": 0,
+                  "push": 0,
+                  "pull": 0,
+                  "size": "md",
+                  "currentWidth": 6
+                },
+                {
+                  "components": [
+                    {
+                      "label": "Province",
+                      "widget": "choicesjs",
+                      "tableView": true,
+                      "data": {
+                        "values": [
+                          {
+                            "label": "Alberta",
+                            "value": "AB"
+                          },
+                          {
+                            "label": "British Columbia",
+                            "value": "BC"
+                          },
+                          {
+                            "label": "Manitoba",
+                            "value": "MB"
+                          },
+                          {
+                            "label": "New Brunswick",
+                            "value": "NB"
+                          },
+                          {
+                            "label": " Newfoundland and Labrador",
+                            "value": "NL"
+                          },
+                          {
+                            "label": "Nova Scotia",
+                            "value": "NS"
+                          },
+                          {
+                            "label": "Ontario",
+                            "value": "ON"
+                          },
+                          {
+                            "label": "Prince Edward Island",
+                            "value": "PE"
+                          },
+                          {
+                            "label": "Quebec",
+                            "value": "QC"
+                          },
+                          {
+                            "label": "Saskatchewan",
+                            "value": "SK"
+                          },
+                          {
+                            "label": "Yukon",
+                            "value": "YT"
+                          },
+                          {
+                            "label": "Nunavut",
+                            "value": "NU"
+                          },
+                          {
+                            "label": "Northwest Territories",
+                            "value": "NT"
+                          }
+                        ]
+                      },
+                      "validate": {
+                        "required": true,
+                        "onlyAvailableItems": true
+                      },
+                      "key": "provinceState",
+                      "conditional": {
+                        "show": true,
+                        "when": "mailingAddress.selectedCountry",
+                        "eq": "Canada"
+                      },
+                      "attributes": {
+                        "data-cy": "provinceState"
+                      },
+                      "type": "select",
+                      "input": true
+                    },
+                    {
+                      "label": "Other Country",
+                      "placeholder": "Enter your country",
+                      "tableView": true,
+                      "validate": {
+                        "required": true,
+                        "maxLength": 100
+                      },
+                      "key": "otherCountry",
+                      "conditional": {
+                        "show": true,
+                        "when": "selectedCountry",
+                        "eq": "other"
+                      },
+                      "attributes": {
+                        "data-cy": "otherCountry"
+                      },
+                      "type": "textfield",
+                      "input": true,
+                      "hideOnChildrenHidden": false
+                    },
+                    {
+                      "label": "country",
+                      "redrawOn": "data",
+                      "calculateValue": "value = data.mailingAddress.selectedCountry === 'other' ? data.mailingAddress.otherCountry : data.mailingAddress.selectedCountry;\n",
+                      "calculateServer": true,
+                      "key": "country",
+                      "type": "hidden",
+                      "input": true,
+                      "tableView": false
+                    }
+                  ],
+                  "width": 6,
+                  "offset": 0,
+                  "push": 0,
+                  "pull": 0,
+                  "size": "md",
+                  "currentWidth": 6
+                }
+              ],
+              "hideOnChildrenHidden": false,
+              "key": "columns7",
+              "type": "columns",
+              "input": false,
+              "tableView": false
+            },
+            {
+              "label": "Columns",
+              "columns": [
+                {
+                  "components": [
+                    {
+                      "label": "City",
+                      "tableView": true,
+                      "validate": {
+                        "required": true,
+                        "maxLength": 100
+                      },
+                      "key": "city",
+                      "attributes": {
+                        "data-cy": "city"
+                      },
+                      "type": "textfield",
+                      "input": true,
+                      "hideOnChildrenHidden": false
+                    }
+                  ],
+                  "width": 6,
+                  "offset": 0,
+                  "push": 0,
+                  "pull": 0,
+                  "size": "md",
+                  "currentWidth": 6
+                },
+                {
+                  "components": [
+                    {
+                      "label": "Postal / Zip Code",
+                      "inputMask": "A9A9A9",
+                      "displayMask": "A9A 9A9",
+                      "tableView": true,
+                      "case": "uppercase",
+                      "validate": {
+                        "required": true,
+                        "minLength": 6,
+                        "maxLength": 6
+                      },
+                      "key": "canadaPostalCode",
+                      "conditional": {
+                        "show": true,
+                        "when": "selectedCountry",
+                        "eq": "Canada"
+                      },
+                      "attributes": {
+                        "data-cy": "canadaPostalCode"
+                      },
+                      "type": "textfield",
+                      "input": true,
+                      "hideOnChildrenHidden": false
+                    },
+                    {
+                      "label": "Postal/ZIP code ",
+                      "tableView": true,
+                      "validate": {
+                        "required": true,
+                        "maxLength": 100
+                      },
+                      "key": "otherPostalCode",
+                      "conditional": {
+                        "show": true,
+                        "when": "selectedCountry",
+                        "eq": "other"
+                      },
+                      "attributes": {
+                        "data-cy": "otherPostalCode"
+                      },
+                      "type": "textfield",
+                      "input": true
+                    },
+                    {
+                      "label": "PostalCode",
+                      "calculateValue": "value = data.mailingAddress.canadaPostalCode ?  data.mailingAddress.canadaPostalCode : data.mailingAddress.otherPostalCode;",
+                      "calculateServer": true,
+                      "key": "postalCode",
+                      "type": "hidden",
+                      "input": true,
+                      "tableView": false
+                    }
+                  ],
+                  "width": 6,
+                  "offset": 0,
+                  "push": 0,
+                  "pull": 0,
+                  "size": "md",
+                  "currentWidth": 6
+                }
+              ],
+              "hideOnChildrenHidden": false,
+              "key": "columns8",
+              "type": "columns",
+              "input": false,
+              "tableView": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "html": "<p><span style=\"background-color:rgb(255,255,255);color:rgba(0,0,0,0.87);\">By continuing into the StudentAidBC Application you agree to StudentAid BC&rsquo;s Privacy policy.</span></p>\n",
+      "label": "Content",
+      "customClass": "text-center",
+      "refreshOnChange": false,
+      "key": "content4",
+      "type": "content",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "label": "mode (create/edit)",
+      "key": "mode",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "label": "applicationId",
+      "persistent": "client-only",
+      "key": "applicationId",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "label": "applicationStatus",
+      "persistent": "client-only",
+      "key": "applicationStatus",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    }
+  ]
+}

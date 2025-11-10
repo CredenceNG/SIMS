@@ -1,0 +1,139 @@
+{
+  "title": "Appeals - Staff Approval",
+  "name": "staffApprovalAppeal",
+  "path": "staffapprovalappeal",
+  "type": "form",
+  "display": "form",
+  "tags": [
+    "common"
+  ],
+  "components": [
+    {
+      "label": "Income",
+      "tag": "p",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "Decision",
+      "refreshOnChange": false,
+      "customClass": "category-header-medium primary-color",
+      "key": "newIncome",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "title": "Income panel",
+      "collapsible": false,
+      "hideLabel": true,
+      "key": "incomePanel",
+      "type": "panel",
+      "label": "Panel",
+      "input": false,
+      "tableView": false,
+      "components": [
+        {
+          "label": "Approve for reassessment?",
+          "optionsLabelPosition": "right",
+          "inline": false,
+          "tableView": false,
+          "values": [
+            {
+              "label": "Yes",
+              "value": "Approved",
+              "shortcut": ""
+            },
+            {
+              "label": "No",
+              "value": "Declined",
+              "shortcut": ""
+            }
+          ],
+          "dataType": "auto",
+          "validate": {
+            "required": true,
+            "onlyAvailableItems": true
+          },
+          "key": "appealStatus",
+          "type": "radio",
+          "input": true
+        },
+        {
+          "label": "Notes",
+          "autoExpand": false,
+          "showCharCount": true,
+          "tableView": true,
+          "validate": {
+            "required": true,
+            "maxLength": 1000
+          },
+          "key": "noteDescription",
+          "type": "textarea",
+          "input": true
+        },
+        {
+          "label": "HTML",
+          "tag": "p",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "<strong>Approved by: </strong>{{ data.assessedByUserName }} | <strong>Approved on: </strong>{{ data.assessedDate }}",
+          "refreshOnChange": true,
+          "key": "html",
+          "customConditional": "show = data.showAudit && data.appealStatus === \"Approved\";",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        },
+        {
+          "label": "HTML",
+          "tag": "p",
+          "attrs": [
+            {
+              "attr": "",
+              "value": ""
+            }
+          ],
+          "content": "<strong>Declined by: </strong>{{ data.assessedByUserName }} | <strong>Declined on: </strong>{{ data.assessedDate }}",
+          "refreshOnChange": true,
+          "key": "html1",
+          "customConditional": "show = data.showAudit && data.appealStatus === \"Declined\";",
+          "type": "htmlelement",
+          "input": false,
+          "tableView": false
+        }
+      ]
+    },
+    {
+      "label": "showAudit",
+      "defaultValue": "false",
+      "persistent": false,
+      "key": "showAudit",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "label": "applicationId",
+      "persistent": false,
+      "key": "applicationId",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    },
+    {
+      "label": "applicationStatus",
+      "persistent": false,
+      "key": "applicationStatus",
+      "type": "hidden",
+      "input": true,
+      "tableView": false
+    }
+  ]
+}

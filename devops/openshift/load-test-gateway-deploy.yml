@@ -1,0 +1,201 @@
+apiVersion: template.openshift.io/v1
+kind: Template
+metadata:
+  name: ${NAME}
+labels:
+  project: ${PROJECT}
+  service: ${SERVICE_NAME}
+objects:
+  - apiVersion: apps/v1
+    kind: Deployment
+    metadata:
+      labels:
+        app: ${NAME}
+      name: ${NAME}
+    spec:
+      replicas: "${{REPLICAS}}"
+      revisionHistoryLimit: 10
+      selector:
+        matchLabels:
+          app: ${NAME}
+      strategy:
+        type: RollingUpdate
+      template:
+        metadata:
+          labels:
+            app: ${NAME}
+        spec:
+          containers:
+            - env:
+                - name: VERSION
+                  value: ${BUILD_TAG}
+                - name: NODE_ENV
+                  value: ${NODE_ENV}
+                - name: LOAD_TEST_API_PORT
+                  value: "${PORT}"
+                - name: KEYCLOAK_REALM
+                  value: ${KEYCLOAK_REALM}
+                - name: KEYCLOAK_AUTH_URL
+                  value: ${KEYCLOAK_AUTH_URL}
+                - name: POSTGRES_HOST
+                  valueFrom:
+                    secretKeyRef:
+                      key: ${DB_SERVICE_KEY}
+                      name: ${DB_SECRET_NAME}
+                - name: POSTGRES_USER
+                  valueFrom:
+                    secretKeyRef:
+                      key: ${DB_USERNAME_KEY}
+                      name: ${DB_SECRET_NAME}
+                - name: POSTGRES_PASSWORD
+                  valueFrom:
+                    secretKeyRef:
+                      key: ${DB_PASSWORD_KEY}
+                      name: ${DB_SECRET_NAME}
+                - name: POSTGRES_DB
+                  valueFrom:
+                    secretKeyRef:
+                      key: ${SIMS_DB_NAME}
+                      name: ${LOAD_TEST_GATEWAY_SECRET_NAME}
+                - name: DISABLE_ORM_CACHE
+                  value: ${DISABLE_ORM_CACHE}
+                - name: ZEEBE_GRPC_ADDRESS
+                  valueFrom:
+                    secretKeyRef:
+                      key: ${ZEEBE_GRPC_ADDRESS_KEY}
+                      name: ${LOAD_TEST_GATEWAY_SECRET_NAME}
+                - name: ZEEBE_CLIENT_ID
+                  valueFrom:
+                    secretKeyRef:
+                      key: ${ZEEBE_CLIENT_ID_KEY}
+                      name: ${LOAD_TEST_GATEWAY_SECRET_NAME}
+                - name: ZEEBE_CLIENT_SECRET
+                  valueFrom:
+                    secretKeyRef:
+                      key: ${ZEEBE_CLIENT_SECRET_KEY}
+                      name: ${LOAD_TEST_GATEWAY_SECRET_NAME}
+                - name: CAMUNDA_OAUTH_URL
+                  valueFrom:
+                    secretKeyRef:
+                      key: ${CAMUNDA_OAUTH_URL_KEY}
+                      name: ${LOAD_TEST_GATEWAY_SECRET_NAME}
+              image: ${IMAGE_REGISTRY}/${BUILD_NAMESPACE}/${IMAGE_STREAM_TAG}
+              imagePullPolicy: Always
+              name: ${NAME}
+              ports:
+                - containerPort: "${{PORT}}"
+              resources:
+                limits:
+                  memory: ${MEMORY_LIMIT}
+                requests:
+                  cpu: ${CPU_REQUEST}
+                  memory: ${MEMORY_REQUEST}
+  - apiVersion: v1
+    kind: Service
+    metadata:
+      name: ${NAME}
+    spec:
+      ports:
+        - name: http
+          port: 80
+          targetPort: ${{PORT}}
+      selector:
+        app: ${NAME}
+      type: ClusterIP
+  - apiVersion: route.openshift.io/v1
+    kind: Route
+    metadata:
+      name: ${NAME}-route
+      annotations:
+        haproxy.router.openshift.io/balance: leastconn
+        haproxy.router.openshift.io/disable_cookies: "true"
+        haproxy.router.openshift.io/hsts_header: max-age=31536000;includeSubDomains;preload
+        haproxy.router.openshift.io/timeout: 30s
+    spec:
+      host: ${HOST_NAME}
+      path: ${PATH}
+      tls:
+        insecureEdgeTerminationPolicy: Redirect
+        termination: edge
+        certificate: |
+          -----BEGIN CERTIFICATE-----
+          ${TLS_CERTIFICATE}
+          -----END CERTIFICATE-----
+        key: |
+          -----BEGIN PRIVATE KEY-----
+          ${TLS_KEY}
+          -----END PRIVATE KEY-----
+        caCertificate: |
+          -----BEGIN CERTIFICATE-----
+          ${TLS_CA_CERTIFICATE}
+          -----END CERTIFICATE-----
+      to:
+        kind: Service
+        name: ${NAME}
+parameters:
+  - name: NAME
+    required: true
+  - name: PROJECT
+    value: sims
+  - name: SERVICE_NAME
+    value: queue-consumers
+  - name: MEMORY_LIMIT
+    value: "512M"
+  - name: CPU_REQUEST
+    value: "0.2"
+  - name: MEMORY_REQUEST
+    value: "256M"
+  - name: REPLICAS
+    value: "1"
+  - name: DB_SERVICE_KEY
+    value: pgbouncer-host
+  - name: DB_SECRET_NAME
+    value: simsdb-pguser-app-database-user
+  - name: DB_USERNAME_KEY
+    value: user
+  - name: DB_PASSWORD_KEY
+    value: password
+  - name: SIMS_DB_NAME
+    value: sims-db-name
+  - name: DISABLE_ORM_CACHE
+    value: "true"
+  - name: IMAGE_STREAM_TAG
+    required: true
+  - name: BUILD_NAMESPACE
+    required: true
+  - name: IMAGE_REGISTRY
+    value: image-registry.openshift-image-registry.svc:5000
+  - name: NODE_ENV
+    value: "production"
+  - name: BUILD_TAG
+    value: "0"
+  - name: LOAD_TEST_GATEWAY_SECRET_NAME
+    required: true
+  - name: ZEEBE_GRPC_ADDRESS_KEY
+    value: zeebe-address
+    required: true
+  - name: ZEEBE_CLIENT_ID_KEY
+    value: zeebe-client-id
+    required: true
+  - name: ZEEBE_CLIENT_SECRET_KEY
+    value: zeebe-client-secret
+    required: true
+  - name: CAMUNDA_OAUTH_URL_KEY
+    value: camunda-oauth-url
+    required: true
+  - name: PATH
+    value: "/load-test/"
+  - name: PORT
+    required: true
+  - name: HOST_NAME
+    required: true
+  - name: KEYCLOAK_AUTH_URL
+    required: true
+  - name: KEYCLOAK_REALM
+    required: true
+  - name: TLS_CERTIFICATE
+    required: true
+  - name: TLS_KEY
+    required: true
+  - name: TLS_CA_CERTIFICATE
+    required: true

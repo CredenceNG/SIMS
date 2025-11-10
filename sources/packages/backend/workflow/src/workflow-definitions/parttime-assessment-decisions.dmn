@@ -1,0 +1,1684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20191111/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:biodi="http://bpmn.io/schema/dmn/biodi/2.0" xmlns:modeler="http://camunda.org/schema/modeler/1.0" xmlns:camunda="http://camunda.org/schema/1.0/dmn" id="dmnPartTimeAssessmentDecisions" name="dmnPartTimeAssessmentDecisions" namespace="http://camunda.org/schema/1.0/dmn" exporter="Camunda Modeler" exporterVersion="5.34.0" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.6.0" camunda:diagramRelationId="1a575ead-1e6d-468c-901a-766a35569b38">
+  <decision id="dmnPartTimeProgramYearMaximums" name="dmnPartTimeProgramYearMaximums">
+    <decisionTable id="DecisionTable_1oyvbif" hitPolicy="FIRST">
+      <input id="InputClause_02zjhj9" label="programYear">
+        <inputExpression id="LiteralExpression_0yellvk" typeRef="string">
+          <text>programYear</text>
+        </inputExpression>
+      </input>
+      <output id="OutputClause_01j97oq" label="limitTransportationAllowance" name="limitTransportationAllowance" typeRef="string" />
+      <output id="OutputClause_05wibwn" label="limitWeeklyMiscellaneousAllowance" name="limitWeeklyMiscellaneousAllowance" typeRef="string" />
+      <output id="OutputClause_0o0ynbc" label="limitWeeklyLessThan35CourseLoadMiscellaneousAllowance" name="limitWeeklyLessThan35CourseLoadMiscellaneousAllowance" typeRef="string" />
+      <output id="OutputClause_0mgznwf" label="limitWeekly35AndMoreCourseLoadMiscellaneousAllowance" name="limitWeekly35AndMoreCourseLoadMiscellaneousAllowance" typeRef="string" />
+      <output id="OutputClause_0zht304" label="limitWeeklyChildCare" name="limitWeeklyChildCare" typeRef="string" />
+      <output id="OutputClause_1o17873" label="limitAdditionalTransportationAllowance" name="limitAdditionalTransportationAllowance" typeRef="string" />
+      <output id="OutputClause_13hw5pm" label="limitAdditionalTransportationPlacement" name="limitAdditionalTransportationPlacement" typeRef="string" />
+      <output id="OutputClause_063ippa" label="limitAdditionalTransportationKMReduction" name="limitAdditionalTransportationKMReduction" typeRef="string" />
+      <output id="OutputClause_1bvdo70" name="limitAdditionalTransportationNonOwner" typeRef="string" />
+      <output id="OutputClause_0zceqx7" name="limitWeeklyBooksAndSupplies" typeRef="string" />
+      <output id="OutputClause_12un2qi" label="limitBooksAndSupplies" name="limitBooksAndSupplies" typeRef="string" />
+      <rule id="DecisionRule_0bfepni">
+        <inputEntry id="UnaryTests_1s74yiy">
+          <text>"2022-2023"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_17ngwzr">
+          <text>13</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ic4wn8">
+          <text>340</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_16vb1cx">
+          <text>10</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0wybf2b">
+          <text>20</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1wnoxiy">
+          <text>268</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1bt4n0g">
+          <text>94</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1f84gpe">
+          <text>25</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_04739bf">
+          <text>0.34</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_00fe5q2">
+          <text>69</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_14vh234">
+          <text>58</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1w5pi6r">
+          <text>0</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1176l6s">
+        <inputEntry id="UnaryTests_037ti6g">
+          <text>"2023-2024"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0rlbjwx">
+          <text>13</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0cmpumd">
+          <text>340</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_11ejb8d">
+          <text>10</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1t8uznj">
+          <text>20</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_139mtog">
+          <text>268</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0lb2a03">
+          <text>94</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0pxmgyg">
+          <text>25</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0tjqma9">
+          <text>0.34</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_06qc618">
+          <text>69</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_029jy41">
+          <text>58</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_17bjm5z">
+          <text>0</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_132jsxw">
+        <inputEntry id="UnaryTests_1vimth4">
+          <text>"2024-2025"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_15iiicn">
+          <text>13</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1jh13yu">
+          <text>340</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_16bm187">
+          <text>10</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0qfm0d7">
+          <text>20</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1sdokfw">
+          <text>268</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_18e2vg7">
+          <text>94</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1pac9jj">
+          <text>25</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0daloqu">
+          <text>0.34</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0m35hdb">
+          <text>69</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_14cpou1">
+          <text>58</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1u8p03q">
+          <text>0</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_02eg2wi">
+        <inputEntry id="UnaryTests_10ll27g">
+          <text>"2025-2026"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0jmcu8u">
+          <text>13</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0htqbj2">
+          <text>340</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_10ucx8k">
+          <text>10</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0czodgb">
+          <text>20</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_02vp5qu">
+          <text>268</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1oaspa2">
+          <text>94</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1vdiuft">
+          <text>25</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1f5suf1">
+          <text>0.34</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0p59ayu">
+          <text>69</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_12iltxw">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0qbwqpy">
+          <text>3000</text>
+        </outputEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <decision id="dmnPartTimeAwardAllowableLimits" name="dmnPartTimeAwardAllowableLimits">
+    <decisionTable id="DecisionTable_0xxr4m4">
+      <input id="InputClause_0pb5vlw" label="programYear">
+        <inputExpression id="LiteralExpression_1vgq21t" typeRef="string">
+          <text>programYear</text>
+        </inputExpression>
+      </input>
+      <output id="OutputClause_1wgs16b" label="limitAwardCSGPAmount" name="limitAwardCSGPAmount" typeRef="string" />
+      <output id="OutputClause_1xuwdvq" label="limitAwardCSPTAmount" name="limitAwardCSPTAmount" typeRef="string" />
+      <output id="OutputClause_0clz6nq" label="limitAwardCSGDAmount" name="limitAwardCSGDAmount" typeRef="string" />
+      <output id="OutputClause_1we5kta" label="limitAwardCSGD2OrLessChildAmount" name="limitAwardCSGD2OrLessChildAmount" typeRef="string" />
+      <output id="OutputClause_0q80r2y" label="limitAwardCSGD3OrMoreChildAmount" name="limitAwardCSGD3OrMoreChildAmount" typeRef="string" />
+      <output id="OutputClause_06ow3mi" label="limitAwardBCAGAmount" name="limitAwardBCAGAmount" typeRef="string" />
+      <output id="OutputClause_03xmz81" label="limitAwardCSLPAmount" name="limitAwardCSLPAmount" typeRef="string" />
+      <output id="OutputClause_1r7s028" label="limitAwardSBSDUnder40CourseLoadAmount" name="limitAwardSBSDUnder40CourseLoadAmount" typeRef="string" />
+      <output id="OutputClause_0k7t9wv" label="limitAwardSBSD40AndUpCourseLoadAmount" name="limitAwardSBSD40AndUpCourseLoadAmount" typeRef="string" />
+      <rule id="DecisionRule_0q02t1l">
+        <inputEntry id="UnaryTests_146qo25">
+          <text>"2022-2023"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0ob1wpq">
+          <text>4000</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0b9gjjr">
+          <text>3600</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_19h3mjt">
+          <text>3840</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_14bcjr3">
+          <text>80</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0syhf2b">
+          <text>120</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1h4sjld">
+          <text>1000</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_06lb1dr">
+          <text>10000</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1tr4rrn">
+          <text>400</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0r2nhuo">
+          <text>800</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_18iyezl">
+        <inputEntry id="UnaryTests_17gq84w">
+          <text>"2023-2024"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_19bzpvn">
+          <text>2800</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_14fu22m">
+          <text>2520</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0cx4qe8">
+          <text>2688</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_18eyxuc">
+          <text>56</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0hf360h">
+          <text>84</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1o64ycq">
+          <text>1000</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_03v0jyl">
+          <text>10000</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_11of8tn">
+          <text>400</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1hf7aas">
+          <text>800</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_12vmaeb">
+        <inputEntry id="UnaryTests_1oji55z">
+          <text>"2024-2025"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0uw0wj0">
+          <text>2800</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1fw5k3h">
+          <text>2520</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1kbpkl8">
+          <text>2688</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0573rw1">
+          <text>56</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1y4a3n8">
+          <text>84</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_13mfa27">
+          <text>1000</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0rt9nwn">
+          <text>10000</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_04eo2p7">
+          <text>400</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_14djdeg">
+          <text>800</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0akyvuz">
+        <inputEntry id="UnaryTests_0ms48a1">
+          <text>"2025-2026"</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1jw7zii">
+          <text>2800</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0prfcwp">
+          <text>2520</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1iklpyy">
+          <text>2688</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_01i6lhs">
+          <text>56</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_06qmjpq">
+          <text>84</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0gdvlih">
+          <text>1000</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0f0jysz">
+          <text>10000</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_138ehgs">
+          <text>400</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_17wnr6z">
+          <text>800</text>
+        </outputEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <decision id="dmnPartTimeAwardFamilySizeVariables" name="dmnPartTimeAwardFamilySizeVariables">
+    <decisionTable id="DecisionTable_1n76gw9">
+      <input id="InputClause_0tc86o2" label="programYear">
+        <inputExpression id="LiteralExpression_1yturt5" typeRef="string">
+          <text>programYear</text>
+        </inputExpression>
+      </input>
+      <input id="InputClause_1chf4kd" label="calculatedDataFamilySize">
+        <inputExpression id="LiteralExpression_1q475lk" typeRef="string">
+          <text>calculatedDataFamilySize</text>
+        </inputExpression>
+      </input>
+      <output id="OutputClause_1mug4e8" label="limitAwardCSPTIncomeCap" name="limitAwardCSPTIncomeCap" typeRef="string" />
+      <output id="OutputClause_0p4eknt" label="limitAwardCSPTSlope" name="limitAwardCSPTSlope" typeRef="string" />
+      <output id="OutputClause_0x9uxtl" label="limitAwardCSPTThresholdIncome" name="limitAwardCSPTThresholdIncome" typeRef="string" />
+      <output id="OutputClause_0vrpqov" label="limitAwardCSGDIncomeCap" name="limitAwardCSGDIncomeCap" typeRef="string" />
+      <output id="OutputClause_1rfjbo9" label="limitAwardCSGD2OrLessChildSlope" name="limitAwardCSGD2OrLessChildSlope" typeRef="string" />
+      <output id="OutputClause_1hz0kf7" label="limitAwardCSGD3OrMoreChildSlope" name="limitAwardCSGD3OrMoreChildSlope" typeRef="string" />
+      <output id="OutputClause_19qf53b" label="limitAwardCSGDThresholdIncome" name="limitAwardCSGDThresholdIncome" typeRef="string" />
+      <output id="OutputClause_0f80yob" label="limitAwardBCAGIncomeCap" name="limitAwardBCAGIncomeCap" typeRef="string" />
+      <output id="OutputClause_03ngb7h" label="limitAwardBCAGSlope" name="limitAwardBCAGSlope" typeRef="string" biodi:width="192" />
+      <output id="OutputClause_0etja44" label="limitAwardBCAGThresholdIncome" name="limitAwardBCAGThresholdIncome" typeRef="string" />
+      <output id="OutputClause_040aoed" label="limitAwardCSLPThresholdIncome" name="limitAwardCSLPThresholdIncome" typeRef="string" />
+      <output id="OutputClause_1ehlydt" label="limitAwardSBSDThresholdIncome" name="limitAwardSBSDThresholdIncome" typeRef="string" />
+      <output id="OutputClause_1sa2bwr" label="limitAwardCSGPThresholdIncome" name="limitAwardCSGPThresholdIncome" typeRef="string" />
+      <rule id="DecisionRule_0kum11p">
+        <inputEntry id="UnaryTests_19jag1x">
+          <text>"2022-2023"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_012ainh">
+          <text>1</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0onbx4v">
+          <text>32102</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0axujgy">
+          <text>0.114240</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_02h90ec">
+          <text>63615</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ju83h5">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0ncsqrt">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0359rf9">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0motq8t">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0kw55r3">
+          <text>32102</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_00y0358">
+          <text>0.05712</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1e4ple6">
+          <text>49609</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0dw9y9i">
+          <text>68032</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ms9cw6">
+          <text>68032</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1cmjzn1">
+          <text>68032</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1qdxkly">
+        <inputEntry id="UnaryTests_0tz6vip">
+          <text>"2022-2023"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_08i3boh">
+          <text>2</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1fbkbp0">
+          <text>45399</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_01jpeq5">
+          <text>0.082560</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_01qd7f8">
+          <text>89004</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0nnty1x">
+          <text>45399</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1r6b5gk">
+          <text>0.00183466</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0l1sd8r">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1rsfkob">
+          <text>89004</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1x4merl">
+          <text>45399</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1i33ni3">
+          <text>0.04128</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0aakrbi">
+          <text>69624</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_00cq2ck">
+          <text>95150</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_199haqu">
+          <text>95150</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0cdzztg">
+          <text>95150</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1u9owc3">
+        <inputEntry id="UnaryTests_0zrsok2">
+          <text>"2022-2023"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1nptuv2">
+          <text>3</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1xwismx">
+          <text>55602</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_12ivnt9">
+          <text>0.071040</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0t6wfap">
+          <text>106278</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1709dkr">
+          <text>55602</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1449a1u">
+          <text>0.00157866</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0zbclhe">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0mbu789">
+          <text>106278</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1p118zi">
+          <text>55602</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1dk6v5j">
+          <text>0.03552</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0b2x18q">
+          <text>83755</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1fhkpmj">
+          <text>113517</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1rnoopk">
+          <text>113517</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1rngf38">
+          <text>113517</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_08ap88b">
+        <inputEntry id="UnaryTests_0ibvg7u">
+          <text>"2022-2023"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1dlegpg">
+          <text>4</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1qwd2ze">
+          <text>64204</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0v6o4az">
+          <text>0.068160</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0t7itzr">
+          <text>117021</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_16bacck">
+          <text>64204</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0jhe2b6">
+          <text>0.00151466</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_02v5qdh">
+          <text>0.00227200</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0jlqf99">
+          <text>117021</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_15h036g">
+          <text>64204</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0ml8w61">
+          <text>0.03408</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1thtdg1">
+          <text>93547</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1z03f3m">
+          <text>124773</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0so3etv">
+          <text>124773</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_01p9kwt">
+          <text>124773</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1cy7yhg">
+        <inputEntry id="UnaryTests_0ow4ktd">
+          <text>"2022-2023"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0nunyji">
+          <text>5</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1ylms46">
+          <text>71782</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0qxp2jp">
+          <text>0.065280</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0f9qw2d">
+          <text>126929</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1d9mwc4">
+          <text>71782</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0efpv32">
+          <text>0.00145066</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0zhb7xm">
+          <text>0.00217600</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_04wwigp">
+          <text>126929</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1m20fza">
+          <text>71782</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0bhgp7j">
+          <text>0.03264</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0tnmak6">
+          <text>102419</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1d68b11">
+          <text>135185</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_10j6fvm">
+          <text>135185</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_03rej8d">
+          <text>135185</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0l67go5">
+        <inputEntry id="UnaryTests_1xpd4xf">
+          <text>"2022-2023"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_055qidf">
+          <text>6</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0igztem">
+          <text>78634</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1174htw">
+          <text>0.062400</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1mhoo8v">
+          <text>136326</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1wq9c9g">
+          <text>78634</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0crny4w">
+          <text>0.00138668</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0zhsxbs">
+          <text>0.00208002</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_04lt05o">
+          <text>136326</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1hiucyh">
+          <text>78634</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1q3kqt9">
+          <text>0.03120</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0wl1j41">
+          <text>110685</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0va8gcl">
+          <text>145081</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ruajo5">
+          <text>145081</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1mls8gx">
+          <text>145081</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0v3gq47">
+        <inputEntry id="UnaryTests_19ooinc">
+          <text>"2022-2023"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0cb65f7">
+          <text>&gt;= 7</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_19tnso3">
+          <text>84933</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0axwi2z">
+          <text>0.060480</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0o1uj26">
+          <text>144457</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0uhlm8m">
+          <text>84933</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0ltkbuc">
+          <text>0.00134400</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_095gevz">
+          <text>0.00201600</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0zwg0df">
+          <text>144457</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_03f7fen">
+          <text>84933</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_19h6j5f">
+          <text>0.03024</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0z43pij">
+          <text>118002</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1aiet13">
+          <text>153618</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0i2irxh">
+          <text>153618</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1qbjk48">
+          <text>153618</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1a029xp">
+        <inputEntry id="UnaryTests_15a5gfp">
+          <text>"2023-2024"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1jz9x05">
+          <text>1</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_146nrts">
+          <text>35429</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0oc9gil">
+          <text>0.079968</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_010wzk6">
+          <text>66942</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1vc6les">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0ecsh1d">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0rg4drn">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ogf15j">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0g8al6o">
+          <text>35429</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0m9yef3">
+          <text>0.057119284</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1kcw7uu">
+          <text>52936</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1qechaa">
+          <text>72644</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0pco1ao">
+          <text>72644</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1yec3gj">
+          <text>72644</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1poq4vj">
+        <inputEntry id="UnaryTests_0otivtp">
+          <text>"2023-2024"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1k2rs8g">
+          <text>2</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0mpa451">
+          <text>50104</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1hr31g0">
+          <text>0.057792</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_17ujtav">
+          <text>93709</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0e08efb">
+          <text>50104</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_16t0sl4">
+          <text>0.001284262</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1h0dred">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0mqxc0u">
+          <text>93709</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1twitak">
+          <text>50104</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_10l09c2">
+          <text>0.04127967</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1rv8wdg">
+          <text>74329</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_05p0kl9">
+          <text>101601</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0vk4g3x">
+          <text>101601</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_128u5a2">
+          <text>101601</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1o38dz5">
+        <inputEntry id="UnaryTests_090oni9">
+          <text>"2023-2024"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1vv40iz">
+          <text>3</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1b38whb">
+          <text>61365</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0l9qnzu">
+          <text>0.049728</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0n5txx7">
+          <text>112041</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1njzeyi">
+          <text>61365</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1fw6lkp">
+          <text>0.001105062</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0br2ulh">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0w4zxli">
+          <text>112041</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1jgpdic">
+          <text>61365</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1q0cjkw">
+          <text>0.035519773</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1s84zrm">
+          <text>89518</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0dwq7ty">
+          <text>121213</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0vpyfss">
+          <text>121213</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_141qcj0">
+          <text>121213</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_02evq4z">
+        <inputEntry id="UnaryTests_014rst2">
+          <text>"2023-2024"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0w8jj2y">
+          <text>4</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1lirax8">
+          <text>70859</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1tue1px">
+          <text>0.047712</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1y7zzi7">
+          <text>123676</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_132wkau">
+          <text>70859</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ss5azf">
+          <text>0.001060262</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1t2eqs6">
+          <text>0.0015904</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0ki47s0">
+          <text>123676</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1lfjeh5">
+          <text>70859</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1xpa9t5">
+          <text>0.034079936</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1jzz4zi">
+          <text>100202</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0n95bku">
+          <text>133232</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0owksye">
+          <text>133232</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1bdqhuv">
+          <text>133232</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0yn0oi4">
+        <inputEntry id="UnaryTests_1j8unqh">
+          <text>"2023-2024"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1bj75gg">
+          <text>5</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0mvj89h">
+          <text>79222</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0aux7j0">
+          <text>0.045696</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_06sa2rx">
+          <text>134369</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0zllnbs">
+          <text>79222</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0rv7ikh">
+          <text>0.001015462</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1fhqv4y">
+          <text>0.0015232</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1vi9rmu">
+          <text>134369</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1egdfy8">
+          <text>79222</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1xu76ss">
+          <text>0.032640035</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_04ylsx9">
+          <text>109859</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1d9fk1r">
+          <text>144350</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0jd0qk3">
+          <text>144350</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_13wr347">
+          <text>144350</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_08alp1j">
+        <inputEntry id="UnaryTests_01wemp9">
+          <text>"2023-2024"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1eg0jfx">
+          <text>6</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1h90dwg">
+          <text>86784</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0lfggsr">
+          <text>0.04368</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1n8tl65">
+          <text>144476</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ek5v0k">
+          <text>86784</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_16hs8da">
+          <text>0.000970676</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1bsn5ga">
+          <text>0.001456014</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1nfwq6j">
+          <text>144476</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0c7tm74">
+          <text>86784</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_053nmcm">
+          <text>0.031200166</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0012gnh">
+          <text>118835</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_107pkxw">
+          <text>154917</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1jhykrf">
+          <text>154917</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0euvppm">
+          <text>154917</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0ca5d8i">
+        <inputEntry id="UnaryTests_1u5buc0">
+          <text>"2023-2024"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1q5nz0l">
+          <text>&gt;= 7</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1mhcmbi">
+          <text>93737</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1j45rpo">
+          <text>0.042336</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0pw5n8d">
+          <text>153261</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_06qu2lc">
+          <text>93737</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_04uliw4">
+          <text>0.0009408</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_18gg2hi">
+          <text>0.0014112</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_13icz9h">
+          <text>153261</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0pcmjsa">
+          <text>93737</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0bzrdbq">
+          <text>0.030239903</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1xhhqre">
+          <text>126806</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0n9d6vv">
+          <text>164033</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ngh18a">
+          <text>164033</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1wgpfzw">
+          <text>164033</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1hjz336">
+        <description></description>
+        <inputEntry id="UnaryTests_14wovk1">
+          <text>"2024-2025"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1x51huz">
+          <text>1</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1fym0dr">
+          <text>36811</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_17ozg66">
+          <text>0.079968</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1cfhq6u">
+          <text>68324</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1pbfe3s">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ahpvt2">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_163dti9">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1gkpgoh">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ce5ix0">
+          <text>36811</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_090qa08">
+          <text>0.057119284</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1dk7tsk">
+          <text>54318</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_071hul8">
+          <text>75479</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1iauipr">
+          <text>75479</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1g0vamz">
+          <text>75479</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0x3a2ur">
+        <description></description>
+        <inputEntry id="UnaryTests_0x0gs49">
+          <text>"2024-2025"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1tafd9j">
+          <text>2</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1qnd9nq">
+          <text>52059</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1id13n5">
+          <text>0.057792</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1526aal">
+          <text>95664</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_091rlgo">
+          <text>52059</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0lc72ef">
+          <text>0.001284262</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0s80nt5">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_12okoy2">
+          <text>95664</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_13v1xkc">
+          <text>52059</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_19v5men">
+          <text>0.04127967</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_02bbyr0">
+          <text>76284</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0nzgyz6">
+          <text>105566</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0llmu2j">
+          <text>105566</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0w0p7ql">
+          <text>105566</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1cqlhvh">
+        <description></description>
+        <inputEntry id="UnaryTests_1fbp8bh">
+          <text>"2024-2025"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0wernrp">
+          <text>3</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0q92t53">
+          <text>63760</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1aibjpc">
+          <text>0.049728</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ouy0op">
+          <text>114436</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_05us0ep">
+          <text>63760</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ncbz0j">
+          <text>0.001105062</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0u21n1t">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0ek4rhd">
+          <text>114436</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0cf4t0w">
+          <text>63760</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0x8ek9s">
+          <text>0.035519773</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1mnxhtg">
+          <text>91913</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1fym2yt">
+          <text>125943</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1pymuv7">
+          <text>125943</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_074mpat">
+          <text>125943</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1s57hop">
+        <description></description>
+        <inputEntry id="UnaryTests_091vux0">
+          <text>"2024-2025"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0kvdv5u">
+          <text>4</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1ao6hyi">
+          <text>73624</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1qz9g3b">
+          <text>0.047712</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_08za6km">
+          <text>126441</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0euh9je">
+          <text>73624</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1r9ibya">
+          <text>0.001060262</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1o6xrvh">
+          <text>0.0015904</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1le2t4u">
+          <text>126441</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0trmffk">
+          <text>73624</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_10s1b19">
+          <text>0.034079936</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0805i9l">
+          <text>102967</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1njongo">
+          <text>138431</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ho77xh">
+          <text>138431</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_148lwul">
+          <text>138431</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0m6lox6">
+        <description></description>
+        <inputEntry id="UnaryTests_17xdwuc">
+          <text>"2024-2025"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1y7ewzf">
+          <text>5</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1mlvdff">
+          <text>82313</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1i4qnhf">
+          <text>0.045696</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1gou2ui">
+          <text>137460</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0cct7sg">
+          <text>82313</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_02dkwf5">
+          <text>0.001015462</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0ho1z01">
+          <text>0.0015232</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0z92ycu">
+          <text>137460</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1jszgdm">
+          <text>82313</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1szdjmg">
+          <text>0.032640035</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0h9pk6p">
+          <text>112950</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1bunrey">
+          <text>149983</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0dluprd">
+          <text>149983</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_16kbsa9">
+          <text>149983</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1w1kdag">
+        <description></description>
+        <inputEntry id="UnaryTests_0zxy6vb">
+          <text>"2024-2025"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0bhvlq8">
+          <text>6</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_16h98sh">
+          <text>90170</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1uj94hr">
+          <text>0.04368</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0z2u6q3">
+          <text>147862</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1hocx0c">
+          <text>90170</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_17383c4">
+          <text>0.000970676</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_00db8mw">
+          <text>0.001456014</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0b23qag">
+          <text>147862</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1oedzew">
+          <text>90170</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1hfjx1r">
+          <text>0.031200166</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_165zy9n">
+          <text>122221</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0h0etkv">
+          <text>160962</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ms6294">
+          <text>160962</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1auj4od">
+          <text>160962</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1je5gdp">
+        <description></description>
+        <inputEntry id="UnaryTests_0zvp4k7">
+          <text>"2024-2025"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_133s2og">
+          <text>&gt;= 7</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0lnlz1h">
+          <text>97395</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_14arwa8">
+          <text>0.042336</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0ojzz66">
+          <text>156919</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1glik2a">
+          <text>97395</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ahqdpn">
+          <text>0.0009408</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1jmvz0r">
+          <text>0.0014112</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0cniptb">
+          <text>156919</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_101kvs7">
+          <text>97395</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0ajhs6n">
+          <text>0.030239903</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0amlwy0">
+          <text>130464</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1mp067f">
+          <text>170434</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1najp04">
+          <text>170434</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0sdjvuy">
+          <text>170434</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1nza8r5">
+        <inputEntry id="UnaryTests_1p4d0x9">
+          <text>"2025-2026"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1a9ipqo">
+          <text>1</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1o50tbb">
+          <text>37701</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0zc4l9p">
+          <text>0.079968</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1he4ybx">
+          <text>69214</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_157tq3y">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1chr82e">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1e144p7">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ky5vg0">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_14asgx1">
+          <text>37701</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1nbu6io">
+          <text>0.057119284</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0dxuki1">
+          <text>55208</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1p3uhb0">
+          <text>77305</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1yn7r9g">
+          <text>77305</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1s9nmjm">
+          <text>77305</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0by6tf9">
+        <inputEntry id="UnaryTests_01kodpf">
+          <text>"2025-2026"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0t0sxq5">
+          <text>2</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0kbvizi">
+          <text>53318</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_132t7cs">
+          <text>0.057792</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0gqwbgf">
+          <text>96923</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1rztn03">
+          <text>53318</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_03wdswu">
+          <text>0.001284262</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0fxbv1u">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0jdtkws">
+          <text>96923</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_09441hd">
+          <text>53318</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_07e0tjw">
+          <text>0.04127967</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1f0cvpt">
+          <text>77543</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1l5jvp4">
+          <text>108119</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_16pl86t">
+          <text>108119</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_05pnogy">
+          <text>108119</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0pzgazm">
+        <inputEntry id="UnaryTests_0zu6ucr">
+          <text>"2025-2026"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0zln1c2">
+          <text>3</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_10qcvmr">
+          <text>65302</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0zuig6g">
+          <text>0.049728</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1kghw7e">
+          <text>115978</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0182ay9">
+          <text>65302</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_01thp6p">
+          <text>0.001105062</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1fasfy1">
+          <text>0</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0u3qxn3">
+          <text>115978</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_13cr7d1">
+          <text>65302</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_06zbwfb">
+          <text>0.035519773</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0h9k1gy">
+          <text>93455</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_07udt7z">
+          <text>128989</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0e5r2gc">
+          <text>128989</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0tcj9fs">
+          <text>128989</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0fr58aw">
+        <inputEntry id="UnaryTests_1ki32jz">
+          <text>"2025-2026"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0ggpy3k">
+          <text>4</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0p3f1m4">
+          <text>75405</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_08q4qs2">
+          <text>0.047712</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1qvnfd8">
+          <text>128222</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0er8unj">
+          <text>75405</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_02i5jj3">
+          <text>0.001060262</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ypc4fx">
+          <text>0.0015904</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0vg8738">
+          <text>128222</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_06hjnge">
+          <text>75405</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1hnr0mm">
+          <text>0.034079936</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0e91879">
+          <text>104748</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1p9goul">
+          <text>141779</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_18nd8yc">
+          <text>141779</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_001fw4f">
+          <text>141779</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0ufoeqp">
+        <inputEntry id="UnaryTests_0eoks7z">
+          <text>"2025-2026"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0gmxpor">
+          <text>5</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_14qcs8m">
+          <text>84304</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1uh5vq4">
+          <text>0.045696</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0mt68as">
+          <text>139451</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0db4k3b">
+          <text>84304</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0gevlo5">
+          <text>0.001015462</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0jhfnh7">
+          <text>0.0015232</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ipkh88">
+          <text>139451</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_05f6n3e">
+          <text>84304</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ad75qx">
+          <text>0.032640035</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1keaf3k">
+          <text>114941</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0rt6q6g">
+          <text>153611</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0ky6vb3">
+          <text>153611</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_08vuu6f">
+          <text>153611</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1c5v2v3">
+        <inputEntry id="UnaryTests_0y4kwj8">
+          <text>"2025-2026"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_06faeef">
+          <text>6</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1tgc1zf">
+          <text>92351</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1jkyeyn">
+          <text>0.04368</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0y78ebp">
+          <text>150043</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1xr0axh">
+          <text>92351</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_09m445g">
+          <text>0.000970676</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_036d5eg">
+          <text>0.001456014</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0xwni4m">
+          <text>150043</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1obk458">
+          <text>92351</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0lh8hm5">
+          <text>0.031200166</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1pn000w">
+          <text>124402</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0vd8vqz">
+          <text>164855</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0akz0zt">
+          <text>164855</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0frbr64">
+          <text>164855</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0zv5m5k">
+        <inputEntry id="UnaryTests_0tk0qwx">
+          <text>"2025-2026"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1x0upra">
+          <text>&gt;= 7</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0p7ohoj">
+          <text>99751</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1vq25ww">
+          <text>0.042336</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_012zvrw">
+          <text>159275</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0l6i689">
+          <text>99751</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_13tnvj4">
+          <text>0.0009408</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0tp2dtp">
+          <text>0.0014112</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0arfsi7">
+          <text>159275</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0xonng2">
+          <text>99751</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1eqyrxm">
+          <text>0.030239903</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0f19tfq">
+          <text>132820</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_115nqdm">
+          <text>174557</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1cumsqd">
+          <text>174557</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_09l0l2b">
+          <text>174557</text>
+        </outputEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <dmndi:DMNDI>
+    <dmndi:DMNDiagram>
+      <dmndi:DMNShape id="DMNShape_19k3gt6" dmnElementRef="dmnPartTimeProgramYearMaximums">
+        <dc:Bounds height="80" width="180" x="160" y="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="DMNShape_0ftd9z4" dmnElementRef="dmnPartTimeAwardAllowableLimits">
+        <dc:Bounds height="80" width="180" x="370" y="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="DMNShape_0skwxll" dmnElementRef="dmnPartTimeAwardFamilySizeVariables">
+        <dc:Bounds height="80" width="180" x="580" y="80" />
+      </dmndi:DMNShape>
+    </dmndi:DMNDiagram>
+  </dmndi:DMNDI>
+</definitions>

@@ -1,0 +1,119 @@
+{
+  "title": "Student Request Change",
+  "name": "studentRequestChange",
+  "path": "studentrequestchange",
+  "type": "form",
+  "display": "form",
+  "tags": [
+    "common"
+  ],
+  "components": [
+    {
+      "label": "Form title",
+      "tag": "h2",
+      "className": "category-header-large primary-color",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "When to request a change",
+      "refreshOnChange": false,
+      "key": "formTitle",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "label": "Description",
+      "tag": "p",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "After your school has confirmed your enrolment, you must inform StudentAid BC of any changes to the information you provided in your application.",
+      "refreshOnChange": false,
+      "customClass": "mt-n2",
+      "key": "description",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "label": "Detail",
+      "attrs": [
+        {
+          "attr": "",
+          "value": ""
+        }
+      ],
+      "content": "<strong>Instructions:</strong>\n<br>\n<ul>\n  <li>You must complete all fields on the change request form.</li>\n  <li>All information that has not changed should match what was entered on your application.</li>\n  <li>Information from previously approved change requests on this application must be re-entered for each subsequent change.</li>\n</ul>",
+      "refreshOnChange": false,
+      "customClass": "align-bullets",
+      "key": "detail",
+      "type": "htmlelement",
+      "input": false,
+      "tableView": false
+    },
+    {
+      "title": "Student Request Panel",
+      "collapsible": false,
+      "hideLabel": true,
+      "key": "studentRequestPanel",
+      "type": "panel",
+      "label": "Panel",
+      "input": false,
+      "tableView": false,
+      "components": [
+        {
+          "label": "Application number:",
+          "disabled": true,
+          "tableView": true,
+          "key": "applicationNumber",
+          "type": "textfield",
+          "input": true
+        },
+        {
+          "label": "Request a change to:",
+          "widget": "choicesjs",
+          "tableView": true,
+          "multiple": true,
+          "data": {
+            "values": [
+              {
+                "value": "studentdependantsappeal",
+                "label": "Add/remove dependants"
+              },
+              {
+                "label": "Additional transportation",
+                "value": "studentadditionaltransportationappeal"
+              },
+              {
+                "value": "studentdisabilityappeal",
+                "label": "Disability information"
+              },
+              {
+                "value": "studentfinancialinformationappeal",
+                "label": "Financial information"
+              },
+              {
+                "label": "Partner information and income",
+                "value": "partnerinformationandincomeappeal"
+              }
+            ]
+          },
+          "validate": {
+            "required": true,
+            "onlyAvailableItems": true
+          },
+          "key": "formNames",
+          "type": "select",
+          "input": true
+        }
+      ]
+    }
+  ]
+}
